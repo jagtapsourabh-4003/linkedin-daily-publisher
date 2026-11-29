@@ -1,5 +1,154 @@
 [
   {
+    "date": "2026-11-29",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Documentary Interview",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Corporate Navy",
+        "characterRole": "Innovation Leader",
+        "environment": "Media studio",
+        "cameraStyle": "Interview setup",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Innovation Leader in a Media studio, in an Interview setup, wearing a Smart casual blazer. Out-of-focus microphone in foreground, manager in midground, media studio background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Macy's parade is more than fun.",
+          "content": "For 100 years, Macy's Thanksgiving Day Parade has been a US staple.\nBut this year, it's more. It's a\n\n📌 Source: Adweek (\"For Macy&#8217;s, Its 100th Thanksgiving Day Parade Is About So Much More Than Balloons\")\n\n#Marketing #Leadership #Innovation",
+          "sourceName": "Adweek",
+          "sourceArticle": "For Macy&#8217;s, Its 100th Thanksgiving Day Parade Is About So Much More Than Balloons",
+          "imageHeadline": "*BRAND* LEGACY WINS",
+          "imageSubtext": "100 years of Macy's emotional connection.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Harvard Professor",
+        "layoutFamily": "split-left",
+        "colorPalette": "Monochrome Black",
+        "characterRole": "Technology Evangelist",
+        "environment": "Technology command center",
+        "cameraStyle": "Full-body standing",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Technology Evangelist in a Technology command center, in a Full-body standing shot, wearing a Navy business suit. Glass screen with data in foreground, manager in midground, futuristic command center background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Trust in platforms is vital.",
+          "content": "Brands need to know their ads are safe. But many platforms are 'black boxes'.\nThey don't share how safety decisions are made. This erodes trust.\nPlatforms must open up. They need to provide clear data and processes.\nThis builds confidence for advertisers.\n\nHere’s how to ensure brand safety:\n1. Demand platform transparency. Ask for specific metrics.\n2. Verify safety metrics yourself. Don't just take their word.\n3. Prioritize data accountability. Hold platforms responsible.\n\nHow do you verify platform safety today?\n\n📌 Source: Adweek (\"Show Your Work: Platforms Must Make Safety Decisions That Brands Can Verify\")\n#BrandSafety #AdTech #PlatformTransparency",
+          "sourceName": "Adweek",
+          "sourceArticle": "Show Your Work: Platforms Must Make Safety Decisions That Brands Can Verify",
+          "imageHeadline": "*TRUST* PLATFORMS NOW",
+          "imageSubtext": "Transparency builds brand safety and verification.",
+          "badgeText": "MARKETING WEEK",
+          "ctaText": "GET REPORT"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Book Author",
+        "layoutFamily": "diagonal-layout",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Strategy Consultant",
+        "environment": "Startup hub",
+        "cameraStyle": "Walking shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Strategy Consultant in a Startup hub, in a Walking shot, wearing a White shirt with rolled sleeves. Out-of-focus co-working desks in foreground, manager in midground, vibrant startup office background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Gen Z's Black Friday surprises.",
+          "content": "We think Gen Z lives online. But for Black Friday, they still hit the malls.\nTheir reasons are different. It’s about experience, not just deals.\nThey seek social interaction. They enjoy the physical discovery.\nThis means brands need a fresh approach.\n\nHere are the truths about Gen Z shoppers:\n1. Understand Gen Z motives beyond discounts. They seek experiences.\n2. Offer experiential retail moments. Create memorable in-store events.\n3. Blend online/offline. Use social media to drive mall traffic.\n\nWhat changes have you seen in young shoppers?\n\n📌 Source: Adweek (\"5 Black Friday Truths About Gen Z Shoppers and the Mall\")\n#GenZMarketing #BlackFriday #RetailStrategy",
+          "sourceName": "Adweek",
+          "sourceArticle": "5 Black Friday Truths About Gen Z Shoppers and the Mall",
+          "imageHeadline": "*GEN Z* BLACK FRIDAY",
+          "imageSubtext": "New mall habits for holiday shopping.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "Creative Director",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Looking away",
+        "clothingStyle": "Turtleneck with blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. AI Consultant in an Innovation lab, Looking away, wearing a Turtleneck with blazer. Out-of-focus transparent screens in foreground, manager in midground, high-tech lab background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI changes Black Friday shopping.",
+          "content": "Shoppers are getting smart. They're using AI for product research.\nBefore Black Friday, people use AI to find the best deals and products.\nThis shifts how consumers discover items. It's a new path to purchase.\nMarketers need to adapt quickly.\n\nHere’s how AI is changing discovery:\n1. Monitor AI search trends. See what tools people use.\n2. Optimize product data for AI. Make sure AI can 'read' your info.\n3. Anticipate new discovery paths. Where will AI lead customers?\n\nAre you using AI for your shopping?\n\n📌 Source: Digiday (\"In Graphic Detail: How shoppers are adopting AI for product research ahead of Black Friday\")\n#AIMarketing #BlackFriday #ConsumerBehavior",
+          "sourceName": "Digiday",
+          "sourceArticle": "In Graphic Detail: How shoppers are adopting AI for product research ahead of Black Friday",
+          "imageHeadline": "*AI* SHOPPING HACKS",
+          "imageSubtext": "Consumers use AI for better Black Friday finds.",
+          "badgeText": "AI UPDATE",
+          "ctaText": "TRY WEB APP"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Conference Speaker",
+        "layoutFamily": "phone-mockup",
+        "colorPalette": "Deep Indigo",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Formal university attire",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Keynote Speaker on an Auditorium stage, Looking at camera, wearing Formal university attire. Out-of-focus microphone stand in foreground, manager in midground, blurred audience and stage lights in background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Shorts just got a big update.",
+          "content": "YouTube now lets you add custom thumbnails to Shorts. This is huge!\nCreators can finally control their visual branding. It boosts click-throughs.\nYour Shorts will stand out more. It drives consistency across content.\nThis makes your workflow much smoother.\n\nHere's how to use this new feature:\n1. Design engaging thumbnails. Make them pop and tell a story.\n2. Maintain brand consistency. Use your usual colors and fonts.\n3. Boost Shorts discoverability. A good thumbnail grabs attention.\n\nHow will you use custom Shorts thumbnails?\n\n📌 Source: Social Media Today (\"YouTube enables custom Shorts thumbnails\")\n#YouTubeShorts #CreatorEconomy #VideoMarketing",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "YouTube enables custom Shorts thumbnails",
+          "imageHeadline": "*SHORTS* THUMBNAIL HACKS",
+          "imageSubtext": "Custom thumbnails boost Shorts discoverability now.",
+          "badgeText": "MARKETING WEEK",
+          "ctaText": "GET REPORT"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-11-28",
     "category": "marketing",
     "posts": [
