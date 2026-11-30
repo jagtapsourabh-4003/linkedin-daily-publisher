@@ -1,5 +1,154 @@
 [
   {
+    "date": "2026-12-01",
+    "category": "ai",
+    "posts": [
+      {
+        "designArchetype": "Documentary Interview",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Monochrome Black",
+        "characterRole": "TED Speaker",
+        "environment": "Futuristic workspace",
+        "cameraStyle": "Looking away",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, TED Speaker, in a Futuristic workspace, Looking away, wearing a Conference speaker outfit. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Private AI chat is here.",
+          "content": "Bel-0 is the first truly encrypted AI chatbot. But it's slow. This changes how we think about secure data. Imagine AI that handles sensitive info without risk. This could reshape customer interactions. Privacy-first AI builds trust.\n\n1.  **Understand New Tech:** Encrypted AI offers new possibilities.\n2.  **Rethink Data Security:** How will privacy rules evolve with this?\n3.  **Build Trust:** Use privacy to your brand's advantage.\n\nHow will encrypted AI change your marketing data strategy?\n📌 Source: Wired (\"An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of\")\n#AIChatbot #DataPrivacy #MarketingStrategy",
+          "sourceName": "Wired",
+          "sourceArticle": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+          "imageHeadline": "*PRIVATE* CHATBOTS",
+          "imageSubtext": "The first encrypted AI chatbot is slow but secure.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Book Author",
+        "layoutFamily": "split-right",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Startup Founder",
+        "environment": "Podcast studio",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Startup Founder, in a Podcast studio, Half-body portrait, wearing a White shirt with rolled sleeves. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "AI visibility isn't enough.",
+          "content": "Just showing up in AI answers won't win buyers. Many brands mass-produce generic content. This leads to losing out on real customers. Winning means offering genuine value. Focus on what truly helps your audience.\n\n1.  **Go Beyond Lists:** Create genuinely helpful content.\n2.  **Solve Real Problems:** Understand buyer needs deeply.\n3.  **Build Authority:** Be the go-to resource, not just a mention.\n\nWhat's your strategy to truly win buyers with AI content?\n📌 Source: Marketing AI Institute (\"AI Visibility Isn’t the Finish Line. Here’s What Wins Buyers\")\n#MarketingPlaybook #AIBuyers #ContentStrategy",
+          "sourceName": "Marketing AI Institute",
+          "sourceArticle": "AI Visibility Isn’t the Finish Line. Here’s What Wins Buyers",
+          "imageHeadline": "BEYOND *AI* VISIBILITY",
+          "imageSubtext": "Winning buyers needs more than just showing up.",
+          "badgeText": "MARKETING FRAMEWORK",
+          "ctaText": "GET REPORT"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "Researcher",
+        "environment": "Luxury office",
+        "cameraStyle": "Walking shot",
+        "clothingStyle": "Turtleneck with blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Researcher, in a Luxury office, Walking shot, wearing a Turtleneck with blazer. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Are you addicted to AI?",
+          "content": "A new trend shows people turning to 12-step programs for AI addiction. Tools like Claude and ChatGPT are highly engaging. But overuse can impact real-world connections. Marketers must understand this psychology. It affects how people interact with AI products.\n\n1.  **Recognize Engagement:** AI's appeal is very powerful.\n2.  **Promote Balance:** Design AI interactions thoughtfully.\n3.  **Understand User Behavior:** Impact of AI on daily habits.\n\nHow will brands address AI's role in consumer well-being?\n📌 Source: Wired (\"‘Like Being Friends With Your Drug Dealer’: Inside AA for AI\")\n#AIpsychology #ConsumerBehavior #BrandStrategy",
+          "sourceName": "Wired",
+          "sourceArticle": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+          "imageHeadline": "THE *AI* ADDICTION",
+          "imageSubtext": "Inside the growing trend of AI overuse.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ THE REPORT"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "Conference Speaker",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Author",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Luxury business casual",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Author, on an Auditorium stage, Speaking on stage, wearing Luxury business casual. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "What can AI teach us?",
+          "content": "AI learns from us, but we can also learn from it. AI models uncover hidden patterns. They reveal unexpected connections in data. This can spark new human insights. It helps us see old problems in new ways. Use AI to expand your thinking.\n\n1.  **Observe AI Outputs:** Look for novel data connections.\n2.  **Ask 'Why?':** Understand the logic behind AI's conclusions.\n3.  **Refine Human Strategy:** Use AI insights to innovate.\n\nHow are you learning *from* your AI tools today?\n📌 Source: MIT Technology Review (\"AI learns from us. How can we learn from AI?\")\n#AILearning #Innovation #MarketingConcepts",
+          "sourceName": "MIT Technology Review",
+          "sourceArticle": "AI learns from us. How can we learn from AI?",
+          "imageHeadline": "AI *REVERSE* LEARNING",
+          "imageSubtext": "Discover new insights by observing AI's intelligence.",
+          "badgeText": "AI MARKETING CONCEPT",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Startup Founder",
+        "layoutFamily": "news-card",
+        "colorPalette": "Teal White",
+        "characterRole": "Keynote Speaker",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Side profile",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Keynote Speaker, in a Coffee shop workspace, Side profile, wearing a Navy business suit. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Discover 'alien' marketing.",
+          "content": "AI-driven chemistry is uncovering novel reactions. This is like 'alien science' – finding what humans couldn't. In marketing, we can use AI for similar novel discoveries. Think beyond standard campaigns. Use AI to find untapped audiences or unique angles.\n\n1.  **Define Your Quest:** What novel insight are you seeking?\n2.  **Feed Diverse Data:** Give AI varied inputs for discovery.\n3.  **Iterate & Explore:** Follow AI's unexpected paths.\n\nWhat 'alien science' will your team uncover with AI?\n📌 Source: TechCrunch (\"New AI-driven chemistry discovery points the way to ‘alien science’\")\n#AIMarketing #Workflow #NovelDiscovery",
+          "sourceName": "TechCrunch",
+          "sourceArticle": "New AI-driven chemistry discovery points the way to ‘alien science’",
+          "imageHeadline": "*ALIEN* MARKETING SCIENCE",
+          "imageSubtext": "Use AI to find truly novel marketing discoveries.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "GET THE PLAYBOOK"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-11-30",
     "category": "marketing",
     "posts": [
