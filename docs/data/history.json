@@ -1,5 +1,154 @@
 [
   {
+    "date": "2026-11-30",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Documentary Interview",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Teal White",
+        "characterRole": "Researcher",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Over-the-shoulder",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Researcher persona, Auditorium stage environment, Over-the-shoulder camera, Smart casual blazer. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Super Bowl ads are huge bets.",
+          "content": "Every year, brands spend millions for a few seconds during the Super Bowl. It's more than just airtime. It's about a clear strategy to reach a massive, engaged audience. The best ads don't just entertain; they connect deeply. They build brand love that lasts long after the game.\n1.  **Plan Early:** Start strategy months before kickoff to stand out.\n2.  **Emotional Hook:** Focus on storytelling that resonates deeply with viewers.\n3.  **Cross-Platform:** Extend your ad’s life beyond TV with digital campaigns.\nWhat’s your favorite Super Bowl ad memory?\n📌 Source: Marketing Dive (\"Super Bowl 61: Tracking every ad\")\n#SuperBowlAds #MarketingStrategy #BrandBuilding",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Super Bowl 61: Tracking every ad",
+          "imageHeadline": "SUPER BOWL *AD* BETS",
+          "imageSubtext": "How brands win the biggest marketing stage.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ AD BREAKDOWN"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Investor Pitch",
+        "layoutFamily": "news-card",
+        "colorPalette": "Royal Gold",
+        "characterRole": "Investor",
+        "environment": "Luxury office",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Investor persona, Luxury office environment, Half-body portrait camera, Conference speaker outfit. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Is your agency truly transparent?",
+          "content": "Many businesses worry about hidden fees or unclear pricing from media agencies. But a new wave of agencies is making transparency their core promise. They show clients exactly where every dollar goes. This builds immense trust and stronger partnerships. We need more of this.\n1.  **Clear Fees:** Demand a breakdown of all costs upfront.\n2.  **Open Books:** Ask to see how media buys are tracked and reported.\n3.  **Performance Metrics:** Agree on measurable outcomes, not just activities.\nWhat's your take on agency transparency?\n📌 Source: Digiday (\"Transparency is rarely delivered on by media agencies, some are trying to change that legacy\")\n#AgencyTransparency #MediaBuying #MarketingPlaybook",
+          "sourceName": "Digiday",
+          "sourceArticle": "Transparency is rarely delivered on by media agencies, some are trying to change that legacy",
+          "imageHeadline": "AGENCY *TRUST* BLUEPRINT",
+          "imageSubtext": "Building clear relationships with media partners.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET FRAMEWORK GUIDE"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Apple Keynote",
+        "layoutFamily": "quote-card",
+        "colorPalette": "Monochrome Black",
+        "characterRole": "Professor",
+        "environment": "Creative workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Luxury business casual",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Professor persona, Creative workspace environment, Close-up portrait camera, Luxury business casual. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Stop-motion is making a comeback.",
+          "content": "In a world full of AI-generated visuals, some brands are choosing old-school charm. Chewy, the pet supply company, used stop-motion animation for its holiday ads. This human-crafted approach feels authentic and warm. It stands out from the digital noise. People connect with real artistry.\n1.  **Authenticity Sells:** Hand-crafted content builds deeper emotional bonds.\n2.  **Stand Out:** Differentiate your brand with unique visual styles.\n3.  **Evoke Nostalgia:** Classic techniques can tap into fond memories.\nWhat creative trends are you seeing this holiday season?\n📌 Source: Marketing Dive (\"Chewy jumps on stop-motion animation trend lighting up holiday ads\")\n#MarketingTrends #CreativeStrategy #BrandStorytelling",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Chewy jumps on stop-motion animation trend lighting up holiday ads",
+          "imageHeadline": "*CRAFTED* ADS WIN HEARTS",
+          "imageSubtext": "Why human artistry beats AI-generated visuals.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "EXPLORE CASE STUDY"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. AI Consultant persona, Innovation lab environment, Presentation shot camera, Modern startup hoodie. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI needs content, how to pay?",
+          "content": "As AI models grow, they need massive amounts of data. Publishers create this valuable content. Google is now offering AI licensing programs to compensate publishers for their work. It's a way to fairly value the data that fuels AI. This partnership is crucial for the future of online content.\n1.  **Value Your Content:** Understand your content's worth to AI models.\n2.  **Explore Licensing:** Look into programs that offer fair compensation.\n3.  **Future-Proof:** Secure your place in the AI-powered content ecosystem.\nAre you ready for AI to license your content?\n📌 Source: Digiday (\"A guide to Google’s AI licensing programs for publishers\")\n#AIMarketing #ContentLicensing #PublisherRights",
+          "sourceName": "Digiday",
+          "sourceArticle": "A guide to Google’s AI licensing programs for publishers",
+          "imageHeadline": "AI CONTENT *RIGHTS*",
+          "imageSubtext": "Google's new model for fair publisher compensation.",
+          "badgeText": "AI UPDATE",
+          "ctaText": "READ FULL REPORT"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Book Author",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Author",
+        "environment": "Library",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Author persona, Library environment, Sitting at desk camera, White shirt with rolled sleeves. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "YouTube's AI Studio just got better.",
+          "content": "Imagine asking your AI assistant a question and then immediately asking another, without waiting. YouTube's Ask Studio now lets you do this with simultaneous queries. This supercharges your workflow. No more waiting for one task to finish before starting the next. It's about efficiency!\n1.  **Multitask Smarter:** Run multiple AI queries at once.\n2.  **Save Time:** Reduce wait times and speed up research.\n3.  **Boost Productivity:** Get insights faster for content creation.\nHow will this change your content workflow?\n📌 Source: Social Media Today (\"YouTube enables simultaneous queries in Ask Studio\")\n#AIWorkflow #YouTubeCreator #ProductivityHacks",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "YouTube enables simultaneous queries in Ask Studio",
+          "imageHeadline": "BOOST YOUTUBE *AI* EFFICIENCY",
+          "imageSubtext": "Simultaneous queries revolutionize content research.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "TRY AI STUDIO"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-11-29",
     "category": "marketing",
     "posts": [
