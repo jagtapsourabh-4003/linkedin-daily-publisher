@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-02",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "split-left",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Investor",
+        "environment": "Luxury office",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Foreground: out-of-focus microphone. Midground: Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, as an Investor. Background: Luxury office. Half-body portrait, Modern startup hoodie. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Your employees are marketing gold.",
+          "content": "Ever think about who your best brand advocates are? They're already on your payroll! \n\nCompanies like Gap Inc. are turning their own staff into social media stars. It’s authentic. It’s powerful. It builds real trust. \n\nHere’s why it works: \n1.  **Authenticity Sells:** People trust real stories from real employees more than corporate ads. \n2.  **Broader Reach:** Each employee has their own network. This multiplies your brand’s reach organically. \n3.  **Boosts Morale:** Empowering employees to share their passion makes them feel valued. \n\nAre you tapping into your internal talent for brand building? \n\n📌 Source: Marketing Dive (\"Are employees retailers’ best brand ambassadors?\")\n#EmployeeAdvocacy #BrandStrategy #MarketingTips",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Are employees retailers’ best brand ambassadors?",
+          "imageHeadline": "*EMPLOYEE* POWER",
+          "imageSubtext": "Turn your team into powerful brand advocates.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/876025/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Startup Founder",
+        "layoutFamily": "hero-center",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Startup Founder",
+        "environment": "Startup hub",
+        "cameraStyle": "Interview setup",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Foreground: out-of-focus plants. Midground: Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, as a Startup Founder. Background: Startup hub. Interview setup, Smart casual blazer. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Marketing in-house? Here's how.",
+          "content": "More companies are pulling marketing efforts in-house. Chime is a great example. \n\nIt offers more control and can cut costs. But it’s not always easy. Their Chief Growth Officer shared key lessons. \n\nHere's a quick playbook: \n1.  **Define Core Needs:** Know exactly what skills you need internally vs. external partners. \n2.  **Build Gradually:** Don't rush to bring everything in. Start with key functions and scale. \n3.  **Foster Collaboration:** Make sure internal teams work well together. Break down silos. \n\nAre you considering moving your marketing in-house? \n\n📌 Source: Marketing Dive (\"Why Chime took its marketing in-house — and what it has learned so far\")\n#InhouseMarketing #MarketingPlaybook #GrowthStrategy",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Why Chime took its marketing in-house — and what it has learned so far",
+          "imageHeadline": "*IN-HOUSE* WINS",
+          "imageSubtext": "Master your marketing by bringing it home.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "LEARN THE STRATEGY",
+          "sourceUrl": "https://www.marketingdive.com/news/why-chime-took-its-marketing-in-house-and-what-it-has-learned-so-far/874935/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Apple Keynote",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Crimson Red",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Foreground: out-of-focus lectern. Midground: Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, as a Keynote Speaker. Background: Auditorium stage. Speaking on stage, Conference speaker outfit. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Break the fourth wall in ads.",
+          "content": "Ryan Reynolds' agency Maximum Effort just did it for BowFlex. It's a humorous ad that directly talks to the audience about being an ad. \n\nThis kind of \"meta-marketing\" stands out. It shows self-awareness and can build a stronger connection. \n\nHere’s why it captivates: \n1.  **Unexpected Humor:** It's refreshing when brands don't take themselves too seriously. \n2.  **Direct Connection:** Acknowledging the audience creates an intimate, conversational tone. \n3.  **Memorable Impact:** People remember ads that make them think differently. \n\nCould this style work for your brand story? \n\n📌 Source: Marketing Dive (\"BowFlex eyes a rebound with fourth-wall-breaking ad from Maximum Effort\")\n#CreativeAdvertising #BrandStorytelling #MarketingStrategy",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "BowFlex eyes a rebound with fourth-wall-breaking ad from Maximum Effort",
+          "imageHeadline": "*META-AD* MAGIC",
+          "imageSubtext": "Connect deeper by breaking the fourth wall.",
+          "badgeText": "BRAND INSIGHTS",
+          "ctaText": "SEE THE CAMPAIGN",
+          "sourceUrl": "https://www.marketingdive.com/news/bowflex-eyes-a-rebound-with-fourth-wall-breaking-ad-from-maximum-effort/875918/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "University Chancellor",
+        "layoutFamily": "quote-card",
+        "colorPalette": "Royal Gold",
+        "characterRole": "Innovation Leader",
+        "environment": "Innovation lab",
+        "cameraStyle": "Looking away",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Foreground: out-of-focus computer screen with code. Midground: Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, as an Innovation Leader. Background: Innovation lab. Looking away, White shirt with rolled sleeves. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI unlocks new revenue.",
+          "content": "Sports Illustrated's owner, Authentic Brands Group, is using AI. They have a special AI terminal. \n\nIt helps them find new licensing deals. Imagine AI sifting through data to spot opportunities you'd miss. This isn't just theory. It's happening now. \n\nKey takeaways: \n1.  **Data Discovery:** AI can find patterns and connections in vast datasets, faster than humans. \n2.  **Untapped Value:** It helps uncover hidden revenue streams within existing assets. \n3.  **Strategic Insights:** Provides clear, data-backed ideas for new business ventures. \n\nHow could AI reveal new revenue paths for your brand? \n\n📌 Source: Digiday (\"How Sports Illustrated’s owner is using AI to find licensing opportunities\")\n#AIMarketing #Innovation #Licensing",
+          "sourceName": "Digiday",
+          "sourceArticle": "How Sports Illustrated’s owner is using AI to find licensing opportunities",
+          "imageHeadline": "*AI* REVENUE HACKS",
+          "imageSubtext": "Find hidden licensing opportunities with smart AI.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "DISCOVER MORE",
+          "sourceUrl": "https://digiday.com/media/how-sports-illustrateds-owner-is-using-ai-to-find-licensing-opportunities/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Innovation Lab Researcher",
+        "layoutFamily": "layered-depth",
+        "colorPalette": "Teal White",
+        "characterRole": "Researcher",
+        "environment": "Technology command center",
+        "cameraStyle": "Over-the-shoulder",
+        "clothingStyle": "Turtleneck with blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Foreground: out-of-focus holographic display. Midground: Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, as a Researcher. Background: Technology command center. Over-the-shoulder, Turtleneck with blazer. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Track AI Search clicks.",
+          "content": "Google is now sharing AI search click data with publishers globally. This is huge. \n\nIt means you can see how often users click from AI Overviews and AI Mode to your site. This data is in Search Console. It's vital for understanding AI's impact on your traffic. \n\nHere's how to use it: \n1.  **Monitor Performance:** Check regularly to see traffic shifts from AI features. \n2.  **Optimize Content:** Adjust your content strategy to rank better in AI summaries. \n3.  **Refine Strategy:** Understand what users are seeking when they click through AI. \n\nAre you ready to adapt your content for AI search? \n\n📌 Source: Digiday (\"Google expands AI search click data to publishers globally\")\n#AISearch #ContentStrategy #DigitalMarketing",
+          "sourceName": "Digiday",
+          "sourceArticle": "Google expands AI search click data to publishers globally",
+          "imageHeadline": "*AI TRAFFIC* INSIGHTS",
+          "imageSubtext": "Unlock new data to boost your AI search ranking.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "GET THE DATA",
+          "sourceUrl": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-01",
     "category": "ai",
     "posts": [
