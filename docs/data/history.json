@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-03",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Aurora Violet",
+        "characterRole": "AI Consultant",
+        "environment": "Creative workspace",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Wearing a smart casual blazer in a creative workspace with vibrant neon design monitors in the background, out-of-focus sketch pads in the foreground. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Creative output is getting faster.",
+          "content": "Creative output is getting faster.\n\nMaking custom media variations used to take weeks of tedious production work.\n\nNow, top brands use AI to spin up campaign-ready assets at lightning speed.\n\nHere is how to speed up your creative engine:\n1. Build automated asset templates for all core sizes.\n2. Keep human editors focused on final quality checks.\n3. Test variations across channels simultaneously.\n\nHow do you handle your creative production bottleneck?\n\n📌 Source: Digiday (\"How Cpg Brands Use Ai To Produce Campaign-Ready Assets At Scale\")\n\n#ContentMarketing #CreativeOps #MarketingStrategy #DigitalAds",
+          "sourceName": "Digiday",
+          "sourceArticle": "How CPG brands use AI to produce campaign-ready assets at scale",
+          "imageHeadline": "FAST *ASSETS*",
+          "imageSubtext": "Scale campaign creative without losing brand quality.",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/sponsored/how-cpg-brands-use-ai-produce-campaign-ready-assets-at-scale/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Liquid Gold",
+        "characterRole": "Business Coach",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Wearing a conference speaker outfit on an auditorium stage speaking to a large audience with a glowing podium in the foreground and warm stage lights in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "TikTok Shop is winning wallets.",
+          "content": "TikTok Shop is winning wallets.\n\nMajor retailers are finally jumping into social storefronts with massive success.\n\nIf you want your brand to win on social commerce, follow these three steps:\n1. Turn your product catalog into native video content.\n2. Partner with micro-creators who already sell.\n3. Make checkout friction-free with one tap.\n\nAre you selling directly inside social feeds yet?\n\n📌 Source: Digiday (\"TikTok Shop Shines During The Black Friday Weekend\")\n\n#SocialCommerce #RetailTrends #MarketingPlaybook #Ecommerce",
+          "sourceName": "Digiday",
+          "sourceArticle": "TikTok Shop shines during the Black Friday weekend",
+          "imageHeadline": "SOCIAL *COMMERCE*",
+          "imageSubtext": "Turn casual social scrolls into instant sales.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://digiday.com/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "split-right",
+        "colorPalette": "Midnight Rose",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "Turtleneck with blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Wearing a turtleneck with blazer sitting at a desk in a podcast studio with a professional studio mic in the foreground and acoustic panels in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Spotify Wrapped tells great stories.",
+          "content": "Spotify Wrapped tells great stories.\n\nTheir new global brand campaign turns celebrity listening habits into fun, relatable banter.\n\nHere is what you can learn from their creative approach:\n1. Use real customer or celebrity data to drive humor.\n2. Build campaigns that people actively want to share.\n3. Make your annual recap an event, not a report.\n\nWhat was your top artist on Spotify this year?\n\n📌 Source: Adweek (\"Celebs Face The Music On Their Listening Habits In Spotify's First Global Wrapped Ad\")\n\n#BrandStrategy #Campaigns #CreativeContent #SpotifyWrapped",
+          "sourceName": "Adweek",
+          "sourceArticle": "Celebs Face the Music on Their Listening Habits in Spotify’s First Global Wrapped Ad",
+          "imageHeadline": "WRAPPED *STORIES*",
+          "imageSubtext": "Turn raw listener data into viral cultural moments.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.adweek.com/creativity/celebs-face-the-music-on-their-listening-habits-in-spotifys-first-global-wrapped-ad/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "glassmorphism-card",
+        "colorPalette": "Arctic Blue",
+        "characterRole": "Researcher",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Wearing a modern startup hoodie in a technology command center looking at camera with glowing holographic displays in the foreground and server racks in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Chatbots are becoming ad spaces.",
+          "content": "Chatbots are becoming ad spaces.\n\nOpenAI has not ruled out placing commercial suggestions inside its always-on assistant.\n\nHere is how marketers should prepare for conversational ads:\n1. Optimize your brand for AI answer engines.\n2. Focus on organic visibility in assistant recommendations.\n3. Test conversational engagement loops early.\n\nAre you ready for ads inside AI chats?\n\n📌 Source: Digiday (\"Openai Hasn't Ruled Out Ads In 'Dots', Its Always-On Ai Assistant\")\n\n#ArtificialIntelligence #FutureOfAds #OpenAI #DigitalMarketing",
+          "sourceName": "Digiday",
+          "sourceArticle": "OpenAI hasn’t ruled out ads in ‘dots’, its always-on AI assistant",
+          "imageHeadline": "AI *CHAT ADS*",
+          "imageSubtext": "Prepare your brand for conversational AI discovery platforms.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Business Strategist",
+        "layoutFamily": "neon-border",
+        "colorPalette": "Volcanic Amber",
+        "characterRole": "Strategy Consultant",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Over-the-shoulder",
+        "clothingStyle": "Charcoal executive suit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Wearing a charcoal executive suit in an executive boardroom with an out-of-focus glass whiteboard in the foreground and a city view in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "AI fact-checking saves your brand.",
+          "content": "AI fact-checking saves your brand.\n\nUsing AI to write content is easy, but catching errors is where writers struggle most.\n\nHere is a simple AI fact-checking workflow:\n1. Feed your completed draft into an AI prompt with strict source links.\n2. Ask the model to flag every unverified claim.\n3. Manually verify all flagged stats before publishing.\n\nHow do you catch errors in your marketing copy?\n\n📌 Source: HubSpot Marketing (\"The Best Way I Use Ai As A Writer Isn’t To Write: My Year Of Testing Ai-Assisted Fact-Checking\")\n\n#ContentWriting #AIWorkflow #Productivity #MarketingTips",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "The best way I use AI as a writer isn’t to write: My year of testing AI-assisted fact-checking",
+          "imageHeadline": "AI *VERIFY*",
+          "imageSubtext": "Use simple AI workflows to eliminate content errors instantly.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://blog.hubspot.com/marketing/ai-fact-checking-for-writers"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-02",
     "category": "marketing",
     "posts": [
