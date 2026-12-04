@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-04",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-right",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, short black hair, and black thick-framed glasses, wearing a navy business suit. Friendly confident expression. Foreground features a sleek glass desk corner with a blurred coffee cup, midground shows the manager sitting straight, background is a high-end executive boardroom with glass walls and city views. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "AI agents are blocking your data.",
+          "content": "AI shopping tools and assistants are taking over user searches. The problem? They sit between you and the customer.\n\nYou lose sight of what buyers actually do before they purchase. Traditional metrics miss the entire middle of the funnel.\n\nHere is how to adapt your analytics:\n1. Track intent signals on community channels where users talk freely.\n2. Measure brand mentions inside AI answer engines directly.\n3. Build direct-to-consumer data traps like first-party loyalty loops.\n\nHow is your team tracking buyer behavior in the age of AI assistants?\n\n📌 Source: Marketing Dive (\"AI agents obscure advertisers’ view into customer journey data: report\n\n#MarketingStrategy #DataAnalytics #DigitalMarketing #AI",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "AI agents obscure advertisers’ view into customer journey data: report",
+          "imageHeadline": "AI BLOCKS *DATA*",
+          "imageSubtext": "Customer journeys are turning murky inside AI tools.",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, short black hair, and black thick-framed glasses, wearing a conference speaker outfit. Friendly confident expression. Foreground features an out-of-focus microphone stand, midground shows him speaking on stage gesturing with hands, background is a dark auditorium with warm spotlight beams. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Post-click drops kill conversion rates.",
+          "content": "You spend thousands driving qualified traffic to your landing pages. Then the user clicks, and the momentum dies instantly.\n\nMarketers obsess over top-of-funnel acquisition. But the real revenue hides right after the click happens.\n\nFollow these three steps to fix your post-click journey:\n1. Match the exact headline on your ad to your landing page header.\n2. Remove extra form fields to reduce friction instantly.\n3. Deliver immediate value before asking for personal details.\n\nWhat is your biggest drop-off point after the click?\n\n📌 Source: Digiday (\"Why the post-click experience is performance marketing’s next frontier\")\n\n#PerformanceMarketing #ConversionRate #GrowthHacking #MarketingPlaybook",
+          "sourceName": "Digiday",
+          "sourceArticle": "Why the post-click experience is performance marketing’s next frontier",
+          "imageHeadline": "POST-CLICK *DROPS*",
+          "imageSubtext": "Fix your landing page experience to stop losing buyers.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://digiday.com/sponsored/why-the-post-click-experience-is-performance-marketings-next-frontier/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, short black hair, and black thick-framed glasses, wearing a smart casual blazer. Friendly confident expression. Foreground features green indoor plant leaves softly blurred, midground shows a close-up portrait of the coach, background is a cozy coffee shop workspace with warm ambient pendant lights. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Entertainment beats boring brand ads.",
+          "content": "Nobody wakes up wanting to watch insurance commercials. Geico changed the game by focusing entirely on pure entertainment.\n\nWhen your ads feel like a mini-movie, people stop skipping. They share your content because they genuinely enjoy it.\n\nHere is how to bring entertainment into your strategy:\n1. Build stories around universal human quirks instead of product features.\n2. Hire comedy writers or creators who understand native platform humor.\n3. Stop selling in the first five seconds and start entertaining.\n\nWhich brand commercial made you laugh out loud recently?\n\n📌 Source: Digiday (\"For Geico, the ‘e’ in GEO stands for entertainment\")\n\n#BrandStrategy #Advertising #ContentMarketing #CreativeDesign",
+          "sourceName": "Digiday",
+          "sourceArticle": "For Geico, the ‘e’ in GEO stands for entertainment",
+          "imageHeadline": "ENTERTAIN *FIRST*",
+          "imageSubtext": "How Geico turns boring insurance ads into pure joy.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/for-geico-the-e-in-geo-stands-for-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, short black hair, and black thick-framed glasses, wearing a modern startup hoodie. Friendly confident expression. Foreground features a glowing holographic display frame, midground shows the consultant looking directly at the camera, background is a high-tech technology command center with blue neon glowing screens. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Brands must market to AI agents.",
+          "content": "Marketing used to be simple. You built campaigns to persuade human buyers sitting behind screens.\n\nToday, AI agents make buying decisions on behalf of humans. Startups are shifting from B2B to B2A (Brand-to-Agent).\n\nHere is how to prepare your brand for AI buyers:\n1. Structure your product data so web scrapers and agents can read it instantly.\n2. Optimize your pricing and feature specs in clean JSON tables.\n3. Ensure your API endpoints provide clear answers for automated bots.\n\nIs your marketing team ready to sell to algorithms instead of people?\n\n📌 Source: Adweek (\"Forget B2B: AI Marketing Startups Are Building for B2A\")\n\n#AIMarketing #ArtificialIntelligence #FutureOfWork #MarketingInnovation",
+          "sourceName": "Adweek",
+          "sourceArticle": "Forget B2B: AI Marketing Startups Are Building for B2A",
+          "imageHeadline": "SELL TO *AGENTS*",
+          "imageSubtext": "Why AI bots are your new target audience.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://www.adweek.com/media/forget-b2b-ai-marketing-startups-are-building-for-b2a/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, short black hair, and black thick-framed glasses, wearing a white shirt with rolled sleeves. Friendly confident expression. Foreground features a frosted glass design board with colorful sticky notes, midground shows him presenting in an innovation lab, background is a modern collaborative workspace with wooden accents. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Plan campaigns with AI in minutes.",
+          "content": "Planning a marketing campaign used to take weeks of meetings and endless spreadsheet drafts.\n\nAI can now draft your entire campaign workflow if you give it structured performance data first.\n\nHere is a simple three-step AI campaign workflow:\n1. Feed your past performance data and target objective into your AI tool.\n2. Let the AI generate audience segments, channel choices, and ad drafts.\n3. Review every single asset yourself before hitting launch.\n\nHow much time do you save using AI for campaign planning?\n\n📌 Source: HubSpot Marketing (\"How to plan a marketing campaign with AI: Step by step\")\n\n#AIWorkflow #MarketingAutomation #Productivity #GrowthHacking",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to plan a marketing campaign with AI: Step by step",
+          "imageHeadline": "AI CAMPAIGN *WORKFLOW*",
+          "imageSubtext": "Draft your entire marketing strategy in three simple steps.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/ai-campaign-planning"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-03",
     "category": "marketing",
     "posts": [
