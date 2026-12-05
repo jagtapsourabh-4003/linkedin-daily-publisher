@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-05",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-right",
+        "colorPalette": "Corporate Navy",
+        "characterRole": "Strategy Consultant",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. He is wearing a navy business suit. Foreground features a glass conference table and water glass, midground shows the manager sitting attentively in an executive boardroom, background is a blurred high-end corporate office with soft lighting. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Sponsorships need real data.",
+          "content": "Sponsorships need real data.\n\nBrands are tired of guessing if their sports sponsorships actually work. Major advertisers are now demanding first-party numbers before writing massive checks.\n\nHere is how to evaluate partnerships better:\n1. Track direct fan engagement metrics.\n2. Tie stadium activations to online sales.\n3. Demand transparent reporting from teams.\n\nHow do you measure your brand partnerships today?\n\n📌 Source: Digiday (\"Brands look to first-party sports data to back up sponsorship outlays\")\n\n#SportsMarketing #BrandStrategy #MarketingROI #MediaPlanning",
+          "sourceName": "Digiday",
+          "sourceArticle": "Brands look to first-party sports data to back up sponsorship outlays",
+          "imageHeadline": "SPONSORSHIP *DATA* WINS",
+          "imageSubtext": "Brands demand hard metrics before signing sports deals.",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/brands-look-to-first-party-sports-data-to-back-up-sponsorship-outlays/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. He is wearing a conference speaker outfit. Foreground features an out-of-focus microphone stand, midground shows the manager speaking on an auditorium stage with hand gestures, background is a softly lit dark conference hall. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Scale your holiday creator pool.",
+          "content": "Scale your holiday creator pool.\n\nWorking with creators used to mean hiring a handful of big names. Now, successful brands scale up to hundreds of thousands of micro-partners.\n\nBuild your creator playbook with these steps:\n1. Automate onboarding and brief delivery.\n2. Group creators by niche and budget.\n3. Focus on authentic micro-videos over ads.\n\nWhat is your biggest creator management challenge?\n\n📌 Source: Marketing Dive (\"Influencers are changing holiday marketing: What advertisers need to know\")\n\n#CreatorEconomy #HolidayMarketing #InfluencerStrategy #GrowthPlaybook",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Influencers are changing holiday marketing: What advertisers need to know",
+          "imageHeadline": "SCALE *CREATORS* FAST",
+          "imageSubtext": "Why top brands manage thousands of micro-influencers today.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET FRAMEWORK",
+          "sourceUrl": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. He is wearing a smart casual blazer. Foreground features a steaming coffee cup, midground shows a close-up portrait of the manager smiling warmly, background is a warm modern coffee shop workspace with bokeh lights. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Retailers fight back for funnels.",
+          "content": "Retailers fight back for funnels.\n\nAI shopping assistants are trying to steal product discovery from major retailers. In response, stores are launching their own AI bots to keep buyers inside their ecosystem.\n\nProtect your brand discovery with this approach:\n1. Optimize product data feeds for all AI search bots.\n2. Build proprietary chat assistants on your site.\n3. Offer loyalty perks that AI bots cannot match.\n\nHow do you plan to handle AI search traffic?\n\n📌 Source: Digiday (\"As AI shopping assistants multiply, retailers race to take back the purchase funnel\")\n\n#RetailMedia #AICommerce #ConsumerBehavior #BrandStrategy",
+          "sourceName": "Digiday",
+          "sourceArticle": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
+          "imageHeadline": "OWN THE *FUNNEL* NOW",
+          "imageSubtext": "How retailers are reclaiming product discovery from AI agents.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. He is wearing a modern startup hoodie. Foreground features a glowing holographic display screen, midground shows the manager looking directly at the camera, background is a high-tech technology command center with blue neon displays. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "ChatGPT ads are growing fast.",
+          "content": "ChatGPT ads are growing fast.\n\nOpenAI is scaling ad revenue rapidly while total growth faces questions. Conversational ads are turning chat prompts into a brand discovery channel.\n\nAdapt your messaging for conversational search with these steps:\n1. Answer specific customer questions directly in your text.\n2. Optimize for natural language intent over keywords.\n3. Test conversational ad placements early.\n\nAre you ready for conversational advertising?\n\n📌 Source: Adweek (\"ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls\")\n\n#AIMarketing #ChatAds #OpenAI #FutureOfAds",
+          "sourceName": "Adweek",
+          "sourceArticle": "ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls",
+          "imageHeadline": "CHATGPT *ADS* BOOM",
+          "imageSubtext": "Why conversational advertising is changing the digital search landscape.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "READ ARTICLE",
+          "sourceUrl": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. He is wearing a white shirt with rolled sleeves. Foreground features a floating digital presentation interface, midground shows the manager presenting data in a bright innovation lab, background is a lush green indoor wall with soft architectural lighting. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Automate campaign setup with AI.",
+          "content": "Automate campaign setup with AI.\n\nPlatforms like Snapchat are building native AI bots inside ad managers to help marketers build campaigns instantly and avoid setup errors.\n\nStreamline your workflow with these simple habits:\n1. Use built-in AI assistants for initial ad set configuration.\n2. Prompt bots for creative angle ideas before drafting.\n3. Review automated targeting suggestions to save hours.\nq\nWhat is your favorite AI marketing tool right now?\n\n📌 Source: Marketing Dive (\"Sociable: Snapchat expands AI-powered bot assistance to all advertisers\")\n\n#AIWorkflow #MarketingAutomation #AdTech #Productivity",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Sociable: Snapchat expands AI-powered bot assistance to all advertisers",
+          "imageHeadline": "AUTOMATE *CAMPAIGNS* FAST",
+          "imageSubtext": "How native AI assistants simplify daily ad manager workflows.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "TRY WORKFLOW",
+          "sourceUrl": "https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-04",
     "category": "marketing",
     "posts": [
