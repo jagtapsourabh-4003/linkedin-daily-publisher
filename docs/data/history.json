@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-06",
+    "category": "ai",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-right",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male in late 30s, strategy consultant, executive boardroom background with a blurred mahogany table in the foreground, half-body portrait wearing a navy business suit, confident warm expression, professional appearance, black thick-framed glasses, neat black hair. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Is your brand ready for AGI?",
+          "content": "Is your brand ready for AGI?\n\nArtificial General Intelligence is no longer just a sci-fi dream. It is here.\n\nMarketers must prepare now for a world where AI can match human reasoning across almost every task.\n\nHere is how to adapt your strategy today:\n\n1. Audit your team skills to find gaps where AI can assist.\n2. Focus heavily on human empathy and authentic storytelling.\n3. Test advanced automation tools before your competitors do.\n\nHow is your team preparing for smarter AI tools?\n\n📌 Source: Marketing AI Institute (\"Are You Prepared for AI That’s Better than You at Most Tasks?\")\n\n#ArtificialIntelligence #MarketingStrategy #FutureOfWork #BusinessGrowth",
+          "sourceName": "Marketing AI Institute",
+          "sourceArticle": "Are You Prepared for AI That’s Better than You at Most Tasks?",
+          "imageHeadline": "READY FOR *AGI*",
+          "imageSubtext": "Prepare your brand for smarter than human AI tasks.",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingaiinstitute.com/blog/roose-agi-maicon-2026"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in late 30s, keynote speaker, auditorium stage background with blurred theater seats in the foreground, speaking on stage wearing a conference speaker outfit, engaging warm expression, professional appearance, black thick-framed glasses, neat black hair. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Automate your marketing workflows.",
+          "content": "Automate your marketing workflows.\n\nOpenAI just showed how performance factories run entirely on AI agents.\n\nMarketers can use similar frameworks to fix campaign bottlenecks instantly.\n\nHere is a simple playbook to follow:\n\n1. Map out every repetitive task in your daily campaign setup.\n2. Deploy targeted AI agents to monitor and flag drop-offs.\n3. Let human talent focus entirely on high-level strategy.\n\nWhat workflow are you planning to automate first?\n\n📌 Source: Marketing AI Institute (\"OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too\")\n\n#MarketingAutomation #AIWorkflows #GrowthHacking #DigitalMarketing",
+          "sourceName": "Marketing AI Institute",
+          "sourceArticle": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
+          "imageHeadline": "AUTOMATE *WORKFLOWS*",
+          "imageSubtext": "Build performance factories using smart AI agents.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://www.marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in late 30s, business coach, coffee shop workspace background with blurred steaming coffee cup in the foreground, close-up portrait wearing a smart casual blazer, friendly confident expression, professional appearance, black thick-framed glasses, neat black hair. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Ditch the corporate hype.",
+          "content": "Ditch the corporate hype.\n\nTech empires are growing faster than ever, leaving everyday buyers feeling powerless.\n\nGreat marketing builds real trust instead of forcing inevitable futures.\n\nHere is how smart brands stand out:\n\n1. Listen closely to consumer pushback and adjust quickly.\n2. Keep your messaging transparent and easy to digest.\n3. Put human choice at the center of every campaign.\n\nHow do you build real trust with your audience?\n\n📌 Source: Marketing AI Institute (\"Karen Hao Says AI Labs Are the New Empires. Here’s How People Can Push Back\")\n\n#BrandStrategy #ConsumerPsychology #MarketingTips #TrustBuilding",
+          "sourceName": "Marketing AI Institute",
+          "sourceArticle": "Karen Hao Says AI Labs Are the New Empires. Here’s How People Can Push Back",
+          "imageHeadline": "BUILD *TRUST*",
+          "imageSubtext": "Empower your buyers and reject corporate hype.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingaiinstitute.com/blog/empire-of-ai-hao-maicon-2026"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in late 30s, AI consultant, technology command center background with blurred glowing server racks in the foreground, looking at camera wearing a modern startup hoodie, friendly confident expression, professional appearance, black thick-framed glasses, neat black hair. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Put people first in AI.",
+          "content": "Put people first in AI.\n\nNearly half of all jobs sit directly in the path of rapid automation.\n\nWe need a people-first economy before these shifts overwhelm the market.\n\nHere is how industry leaders can prepare:\n\n1. Upskill your current team before introducing heavy tech.\n2. Combine human oversight with every automated task.\n3. Create clear career paths for entry-level talent.\n\nHow is your team balancing automation with human talent?\n\n📌 Source: Marketing AI Institute (\"AI Stands to Replace Jobs. Here’s a Plan to Put People First\")\n\n#AIMarketing #FutureOfWork #TechTrends #Leadership",
+          "sourceName": "Marketing AI Institute",
+          "sourceArticle": "AI Stands to Replace Jobs. Here’s a Plan to Put People First",
+          "imageHeadline": "PEOPLE *FIRST*",
+          "imageSubtext": "Protect human jobs while embracing smart automation tools.",
+          "badgeText": "AI CONCEPT",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingaiinstitute.com/blog/people-first-approach-to-ai-maicon-2026"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in late 30s, strategy consultant, innovation lab background with blurred glass whiteboard in the foreground, presentation shot wearing a white shirt with rolled sleeves, friendly confident expression, professional appearance, black thick-framed glasses, neat black hair. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Who becomes your next leader?",
+          "content": "Who becomes your next leader?\n\nIf AI handles all entry-level tasks, how do young professionals learn the ropes?\n\nMentorship must evolve to build the next generation of creative minds.\n\nHere is a simple training workflow to adopt:\n\n1. Assign junior staff to audit and refine AI outputs.\n2. Encourage deep critical thinking over routine execution.\n3. Pair young talent with senior strategists for real projects.\n\nHow do you train new talent in the age of AI?\n\n📌 Source: Marketing AI Institute (\"If AI Does the Entry-Level Work, Who Becomes the Next Generation of Leaders?\")\n\n#AIWorkflows #MarketingLeadership #TalentDevelopment #Innovation",
+          "sourceName": "Marketing AI Institute",
+          "sourceArticle": "If AI Does the Entry-Level Work, Who Becomes the Next Generation of Leaders?",
+          "imageHeadline": "NEXT *LEADERS*",
+          "imageSubtext": "Train the next generation when AI handles entry-level work.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://www.marketingaiinstitute.com/blog/ai-and-the-future-of-work-maicon-2026"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-05",
     "category": "marketing",
     "posts": [
