@@ -1,5 +1,154 @@
 [
   {
+    "date": "2026-12-08",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Corporate Navy",
+        "characterRole": "Strategy Consultant",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male in late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Acting as a Strategy Consultant inside an Executive boardroom. Foreground features an out-of-focus glass water pitcher. Midground shows the subject in a Navy business suit. Background features wood-paneled walls and city view through large windows. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Reach is dead.",
+          "content": "Reach is dead.\n\nBrands are chasing millions of empty views.\n\nSmart teams know relevance wins every single time.\n\nHere is how to shift your focus:\n\n1. Know your audience deeply.\n2. Understand what matters to them.\n3. Create content that solves real problems.\n\nStop shouting into the void.\nStart connecting with your actual buyers.\n\n📌 Source: Social Media Today (\"Your 2027 social mantra: Relevance beats reach\")\n\n#MarketingStrategy #SocialMedia #BrandBuilding #BusinessGrowth",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "Your 2027 social mantra: Relevance beats reach",
+          "imageHeadline": "RELEVANCE BEATS *REACH*",
+          "imageSubtext": "Stop chasing empty views and start connecting with buyers.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Acting as a Keynote Speaker on an Auditorium stage. Foreground features a sleek wireless microphone stand. Midground shows the subject in a Conference speaker outfit. Background features a large glowing green presentation screen and dark auditorium seats. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Value creators now.",
+          "content": "Value creators now.\n\nTraditional ads are losing consumer trust.\n\nCreators build real loyalty and high attention.\n\nHere is your playbook to partner right:\n\n1. Find creators who share your brand values.\n2. Give them creative control over messaging.\n3. Track genuine engagement over vanity impressions.\n\nStop treating creators like billboards.\nTreat them like your best marketing partners.\n\n📌 Source: Marketing Dive (\"Advertisers undervalued creator media by $50B in 2026: Comscore\")\n\n#CreatorEconomy #MarketingPlaybook #BrandLoyalty #Strategy",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Advertisers undervalued creator media by $50B in 2026: Comscore",
+          "imageHeadline": "VALUING *CREATORS*",
+          "imageSubtext": "Build real brand loyalty through trusted content creators.",
+          "badgeText": "MARKETING PLAYBOOK",
+          "ctaText": "GET REPORT"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Acting as a Business Coach in a Coffee shop workspace. Foreground features a steaming ceramic coffee mug. Midground shows the subject in a Smart casual blazer. Background features warm blurred indoor lighting and hanging plants. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Humor builds trust.",
+          "content": "Humor builds trust.\n\nPeople scroll past boring corporate ads.\n\nSmart brands turn real customer habits into relatable stories.\n\nHere is what you can copy:\n\n1. Listen to how your buyers talk in real life.\n2. Laugh at the messy parts of their daily lives.\n3. Keep your brand voice warm and human.\n\nStop trying to sound too polished.\nBe real and watch your engagement grow.\n\n📌 Source: Marketing Dive (\"How Hinge turns Gen Z dating insights into relatable campaigns\")\n\n#BrandStrategy #ConsumerPsychology #CreativeCampaigns #Copywriting",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "How Hinge turns Gen Z dating insights into relatable campaigns",
+          "imageHeadline": "HUMOR BUILDS *TRUST*",
+          "imageSubtext": "Turn real consumer insights into unforgettable brand stories.",
+          "badgeText": "WORLD OF MARKETING",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Acting as an AI Consultant inside a Technology command center. Foreground features a glowing translucent holographic screen. Midground shows the subject in a Modern startup hoodie. Background features soft blue server rack lights and tech displays. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Prompts replace keywords.",
+          "content": "Prompts replace keywords.\n\nPeople do not search on Google like they used to.\n\nThey ask complete questions to conversational AI tools.\n\nHere is how to adapt your content today:\n\n1. Write answers directly in your first paragraph.\n2. Target natural phrases instead of robotic keywords.\n3. Build clear content outlines that AI can easily read.\n\nStop writing for search engines.\nStart writing for answer engines.\n\n📌 Source: HubSpot Marketing (\"Keywords vs. prompts: Why they measure different things\")\n\n#AIMarketing #SearchEngineOptimization #FutureOfTech #AIStrategy",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Keywords vs. prompts: Why they measure different things",
+          "imageHeadline": "PROMPTS REPLACE *KEYWORDS*",
+          "imageSubtext": "Adapt your content strategy for conversational answer engines.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Podcast Host",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Deep Indigo",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Acting as a Podcast Host inside a Podcast studio. Foreground features a professional broadcast studio microphone. Midground shows the subject in a White shirt with rolled sleeves. Background features acoustic foam wall panels and warm accent lights. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Automate your research.",
+          "content": "Automate your research.\n\nMarketing teams waste hours gathering data manually.\n\nAI agents can now connect and monitor your workflows.\n\nHere is a simple setup guide:\n\n1. Map out your most repetitive weekly tasks.\n2. Connect your analytics data to your AI assistant.\n3. Set automated alerts for key metric changes.\n\nStop doing manual busywork.\nLet smart workflows run in the background.\n\n📌 Source: HubSpot Marketing (\"AI agent integrations: How to connect, sync, and monitor\")\n\n#AIWorkflow #ProductivityHacks #MarketingAutomation #TechTrends",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "AI agent integrations: How to connect, sync, and monitor",
+          "imageHeadline": "AUTOMATE YOUR *RESEARCH*",
+          "imageSubtext": "Save hours every week with smart AI integrations.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "GET WORKFLOW"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-07",
     "category": "marketing",
     "posts": [
