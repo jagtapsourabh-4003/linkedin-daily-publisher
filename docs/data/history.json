@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-07",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "News Anchor",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Corporate Navy",
+        "characterRole": "News Anchor",
+        "environment": "Media studio",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Charcoal executive suit",
+        "avatarPrompt": "A detailed close-up portrait of an Indian male in his late 30s with warm tan skin, short black hair, and black thick-framed glasses. He has a friendly confident expression and a professional appearance. Wearing a charcoal executive suit. Foreground features a frosted glass news desk out of focus, midground is the man smiling warmly at the camera, and background shows a softly lit TV studio with subtle blue monitors. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, high visual depth, professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Brands are moving beyond digital.",
+          "content": "Brands are moving beyond digital.\n\nTraditional ad spend is cooling down, but real-world culture is heating up fast. Brands are rushing to join live sports and physical events.\n\nHere is how to win in the real world:\n1. Partner where your buyers watch.\n2. Sponsor cultural moments like sports.\n3. Make your brand part of live events.\n\nHow is your brand showing up offline?\n\n📌 Source: Marketing Dive (\"Ulta deepens ties to sports culture as NFL's first beauty retail partner\")\n\n#BrandStrategy #MarketingTrends #SportsMarketing #Advertising",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Ulta deepens ties to sports culture as NFL’s first beauty retail partner",
+          "imageHeadline": "SPORTS *CULTURE* WINS",
+          "imageSubtext": "Brands dive into live physical events and sports.",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/ulta-deepens-ties-to-sports-culture-as-nfls-first-beauty-retail-partner/876400/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "An Indian male in his late 30s with warm tan skin, neat black hair, and black thick-framed glasses standing proudly in front of a glowing digital whiteboard. Wearing a sharp navy business suit. Foreground features blurred glass partition corners, midground subject presenting calmly, background displays soft tech graphs and futuristic lab lighting. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, high visual depth, professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Stop losing your search traffic.",
+          "content": "Stop losing your search traffic.\n\nPeople are shifting away from traditional search engines. They are asking AI assistants for recommendations instead.\n\nHere is a simple playbook to win AI search:\n1. Update content for natural language questions.\n2. Add clear data-backed product insights.\n3. Build strong mentions across trusted third-party sites.\n\nHow do you currently optimize for AI discovery?\n\n📌 Source: HubSpot Marketing (\"How to improve brand visibility in AI search: 8 data-backed content changes to try\")\n\n#AISearch #ContentStrategy #SEOPlaybook #GrowthHacking",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to improve brand visibility in AI search: 8 data-backed content changes to try",
+          "imageHeadline": "WIN *AI* SEARCH",
+          "imageSubtext": "Eight data-backed content shifts to rank in AI tools.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET FRAMEWORK",
+          "sourceUrl": "https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "A close-up editorial portrait of an Indian male in his late 30s with warm tan skin, black hair, and thick-framed black glasses. He is smiling calmly in a cozy urban coffee shop. Wearing a smart casual blazer. Foreground features out-of-focus green indoor plants, midground subject looking thoughtfully into the distance, background shows warm ambient cafe lights. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, high visual depth, professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Data cannot save a boring ad.",
+          "content": "Data cannot save a boring ad.\n\nAdvanced prediction models and targeting can find the right audience. But if your message is dull, no one will care.\n\nHere is how to make ads resonate:\n1. Focus on real human emotions first.\n2. Tell stories that connect on a personal level.\n3. Use data to support creativity, not replace it.\n\nWhat makes a brand ad memorable to you?\n\n📌 Source: Marketing Dive (\"AI can make retail media smarter, but it can’t make customers care\")\n\n#ConsumerPsychology #CreativeStrategy #BrandBuilding #MarketingInsights",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "AI can make retail media smarter, but it can’t make customers care",
+          "imageHeadline": "MAKE THEM *CARE*",
+          "imageSubtext": "Smart algorithms cannot replace genuine creative emotional resonance.",
+          "badgeText": "BRAND PSYCHOLOGY",
+          "ctaText": "READ INSIGHTS",
+          "sourceUrl": "https://www.marketingdive.com/news/ai-can-make-retail-media-smarter-but-it-cant-make-customers-care/875254/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "split-right",
+        "colorPalette": "Electric Blue",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "A cinematic shot of an Indian male in his late 30s with warm tan skin, black hair, and thick black glasses in a futuristic technology command center. Wearing a modern startup hoodie. Foreground features a sleek holographic display frame out of focus, midground is the subject looking directly at the camera with a confident smile, background shows glowing server racks and digital interfaces. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, high visual depth, professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Ads are becoming conversations.",
+          "content": "Ads are becoming conversations.\n\nTraditional banner ads are losing attention. Brands are now testing conversational ad formats inside AI chat applications.\n\nHere is what this means for your strategy:\n1. Customers want instant two-way answers.\n2. AI agents will recommend products inside chat.\n3. Interactive messaging replaces static landing pages.\n\nAre you ready for conversational advertising?\n\n📌 Source: HubSpot Marketing (\"Conversational ads: What they are and how they work\")\n\n#ConversationalAI #FutureOfAds #DigitalMarketing #AIInnovation",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Conversational ads: What they are and how they work",
+          "imageHeadline": "CHAT *ADS* RISE",
+          "imageSubtext": "Ads transform into interactive AI chat conversations.",
+          "badgeText": "AI CONCEPT",
+          "ctaText": "EXPLORE TREND",
+          "sourceUrl": "https://blog.hubspot.com/marketing/conversational-ads"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Podcast Host",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Deep Indigo",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "A professional podcast studio setup featuring an Indian male in his late 30s with warm tan skin, black hair, and black thick-framed glasses. Wearing a crisp white shirt with rolled sleeves. Foreground features a high-end broadcast microphone slightly out of focus, midground subject sitting at the wooden studio desk looking friendly, background displays acoustic wall panels and soft studio lights. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, high visual depth, professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Delegate tasks to your AI tools.",
+          "content": "Delegate tasks to your AI tools.\n\nStop writing prompts from scratch every single day. Modern AI apps now let you set up reusable skills to automate repetitive work instantly.\n\nHere is how to set up your workflow:\n1. Identify repetitive weekly marketing tasks.\n2. Create a dedicated assistant prompt template.\n3. Save and reuse it across your team.\n\nWhat task will you automate first this week?\n\n📌 Source: HubSpot Marketing (\"How to install and use Claude Skills right away\")\n\n#AIWorkflow #ProductivityHacks #MarketingOps #Automation",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to install and use Claude Skills right away [2026]",
+          "imageHeadline": "SAVE *HOURS* DAILY",
+          "imageSubtext": "Automate routine marketing workflows with reusable assistant skills.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "VIEW GUIDE",
+          "sourceUrl": "https://blog.hubspot.com/marketing/use-claude-skills"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-06",
     "category": "ai",
     "posts": [
