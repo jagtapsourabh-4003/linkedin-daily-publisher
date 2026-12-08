@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-09",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, wearing a navy business suit in an executive boardroom with a blurred glass conference table in the foreground and a sleek glass wall in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Search is paying the bill.",
+          "content": "Search is footing retail media's bill in 2027.\n\nOver half of buyers feel direct pressure to buy retail ads today.\n\nIf you sell online, organic visibility alone won't cut it anymore.\n\nHere is how to adapt:\n1. Align search budgets directly with retail networks.\n2. Treat shopping platforms as pure performance channels.\n3. Monitor ROI across every single touchpoint.\n\nHow is your budget shifting this year?\n\n📌 Source: Adweek (\"Search Is Footing Retail Media's Bill in 2027\")\n\n#RetailMedia #SearchMarketing #DigitalAds #AdSpend",
+          "sourceName": "Adweek",
+          "sourceArticle": "Search Is Footing Retail Media's Bill in 2027",
+          "imageHeadline": "SEARCH PAYS *BILLS*",
+          "imageSubtext": "Retail media budgets shift heavily toward search channels.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.adweek.com/commerce/search-is-footing-retail-medias-bill-in-2027/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, wearing a conference speaker outfit on an auditorium stage with an out-of-focus microphone in the foreground and warm stage spotlights in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Fix your email metrics.",
+          "content": "Email won't tell you when it breaks.\n\nOver a third of senders track metrics that do not actually exist.\n\n Vanity data hides real drops in conversion.\n\nFollow these steps to audit your list:\n1. Purge subscribers who have been inactive for 90 days.\n2. Tie email goals directly to closed revenue.\n3. Test deliverability rates every single month.\n\nWhat metric do you trust the most?\n\n📌 Source: Marketing Dive (\"Email won’t tell you when it breaks. But your missed targets will.\")\n\n#EmailMarketing #ConversionRate #DataAnalytics #MarketingTips",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Email won’t tell you when it breaks. But your missed targets will.",
+          "imageHeadline": "FIX YOUR *METRICS*",
+          "imageSubtext": "Stop tracking vanity metrics that hide revenue losses.",
+          "badgeText": "PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, wearing a smart casual blazer in a coffee shop workspace with a coffee cup in the foreground and warm ambient cafe seating in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Listen to your fans.",
+          "content": "The best campaigns of 2026 proved listening beats shouting.\n\nBrands that won big focused on long-term consumer trust over quick viral hits.\n\nTrue connection creates lasting brand loyalty.\n\nHere is how to apply this approach:\n1. Build community feedback loops into product design.\n2. Answer customer questions publicly and honestly.\n3. Reward your most loyal brand advocates.\n\nHow does your brand listen to buyers?\n\n📌 Source: Marketing Dive (\"The best campaigns of 2026 show how brands are listening to consumers\")\n\n#BrandStrategy #ConsumerBehavior #MarketingSuccess #CustomerLoyalty",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "The best campaigns of 2026 show how brands are listening to consumers",
+          "imageHeadline": "LISTEN TO *FANS*",
+          "imageSubtext": "Top campaigns of 2026 prioritized listening over shouting.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, wearing a modern startup hoodie in a technology command center with glowing server lights in the foreground and digital displays in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Fix your AI brand image.",
+          "content": "AI answer engines describe your brand before buyers ever visit your site.\n\nIf that description is wrong, you lose customers instantly.\n\nProtecting your digital reputation requires proactive steps.\n\nHere is your quick action plan:\n1. Audit what AI tools say about your business today.\n2. Update public knowledge bases with clear facts.\n3. Publish transparent guides to counter bad reviews.\n\nWhat does AI say about your company?\n\n📌 Source: HubSpot Marketing (\"How to fix negative brand sentiment in AI: A playbook\")\n\n#AIMarketing #BrandReputation #ArtificialIntelligence #DigitalMarketing",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to fix negative brand sentiment in AI: A playbook",
+          "imageHeadline": "FIX YOUR *AI IMAGE*",
+          "imageSubtext": "AI engines shape buyer perceptions before they visit your site.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://blog.hubspot.com/marketing/fix-negative-brand-sentiment-ai"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Podcast Host",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Deep Indigo",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, wearing a white shirt with rolled sleeves in a podcast studio with a studio microphone in the foreground and soundproof acoustic wall panels in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Connect chat data cleanly.",
+          "content": "OpenAI's Business Hub gives brands direct visibility into first-party data.\n\nWithout clear metrics, tracking ROI remains a challenge.\n\nMake sure your data workflow stays clear.\n\nHere is how to set it up:\n1. Connect your customer feedback logs to the hub.\n2. Define simple weekly tracking metrics.\n3. Review insights with your core team regularly.\n\nHow do you measure your AI chat data?\n\n📌 Source: Digiday (\"Brands, publishers see ChatGPT’s Business Hub as a first-party data win shrouded in uncertainty\")\n\n#AIWorkflow #DataPrivacy #MarketingTech #BusinessGrowth",
+          "sourceName": "Digiday",
+          "sourceArticle": "Brands, publishers see ChatGPT’s Business Hub as a first-party data win shrouded in uncertainty",
+          "imageHeadline": "CONNECT *CHAT DATA*",
+          "imageSubtext": "Navigate first-party data insights from AI business tools.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/podcasts/brands-publishers-see-chatgpts-business-hub-as-a-first-party-data-win-shrouded-in-uncertainty/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-08",
     "category": "marketing",
     "posts": [
