@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-10",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-right",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Strategy Consultant",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, wearing a navy business suit. Foreground features a glass conference table and blurred water glass. Midground subject seated in the executive boardroom looking at the camera. Background shows a wooden panel wall with subtle soft lighting. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "BUYING THROUGH *AGENTS*",
+          "content": "Agencies are changing how they buy media.\n\nButler/Till announced it will put a significant share of its media buying through AI agents soon.\n\nThis is not a future projection. It is happening right now.\n\nWhen algorithms handle standard media bids, human marketers must shift focus.\n\nHere is how to adapt your strategy:\n\n1. Target the Agent\nAI tools do not care about flashy brand fluff. They parse clear product specifications, reviews, and verified data.\n\n2. Focus on First-Party Data\nAgents rely on clean structured inputs. If your data is messy, the algorithm skips you.\n\n3. Keep Human Oversight\nLet automation handle routine execution while your team focuses on creative storytelling.\n\nHow is your team preparing for agent-driven buying?\n\n📌 Source: Digiday (\"Butler/Till will put a fifth of its buying through agents next year, under supervision\")\n\n#MediaBuying #AgencyLife #MarketingTrends #FutureOfWork",
+          "sourceName": "Digiday",
+          "sourceArticle": "Butler/Till will put a fifth of its buying through agents next year, under supervision",
+          "imageHeadline": "BUYING THROUGH *AGENTS*",
+          "imageSubtext": "Agencies shift routine media buying to automated AI systems.",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Royal Gold",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, wearing a conference speaker outfit. Foreground features an out-of-focus stage microphone. Midground subject standing on the auditorium stage gesturing gracefully. Background shows warm dramatic stage spotlights and dark auditorium seats. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "FIX YOUR *AEO SETUP*",
+          "content": "Traditional SEO is no longer enough.\n\nWhen buyers search using AI tools, standard keyword lists miss the mark entirely.\n\nYou need Answer Engine Optimization to win.\n\nHere is a simple playbook to update your content:\n\n1. Map Real Prompts\nLook at the exact conversational questions your ideal customers ask AI assistants.\n\n2. Run Content Gap Audits\nCompare your existing pages against those prompt queries and fix missing answers.\n\n3. Add Clear Citations\nInclude verified data points and clear expert sources that AI can easily reference.\n\nHow often do you refresh your top website pages?\n\n📌 Source: HubSpot Marketing (\"How to repurpose existing content for AEO\")\n\n#SEO #ContentStrategy #AEO #GrowthPlaybook",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to repurpose existing content for AEO",
+          "imageHeadline": "FIX YOUR *AEO SETUP*",
+          "imageSubtext": "Adapt your website content for conversational AI search engines.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET FRAMEWORK",
+          "sourceUrl": "https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, wearing a smart casual blazer. Foreground features a blurred coffee cup on a wooden table. Midground subject sitting in a cozy coffee shop workspace smiling at the camera. Background features warm blurred cafe lighting and green plants. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "TURN FANDOM *GOLD*",
+          "content": "Great marketing does not just sell products.\n\nIt captures real customer obsessions and turns them into cultural moments.\n\nLook at how top brands win today:\n\n1. Join Real Culture\nStop talking only about your features. Connect your brand to sports, music, and entertainment.\n\n2. Partner with Creators\nMultiyear deals with top internet personalities build instant trust with younger audiences.\n\n3. Stay Consistent\nFandom takes years to build and seconds to lose. Show up where your audience hangs out.\n\nWhat brand campaign inspired you this month?\n\n📌 Source: Marketing Dive (\"Taco Bell’s CMO on turning customer obsessions into marketing gold\")\n\n#BrandStrategy #Fandom #MarketingInspo #ConsumerBehavior",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Taco Bell’s CMO on turning customer obsessions into marketing gold",
+          "imageHeadline": "TURN FANDOM *GOLD*",
+          "imageSubtext": "How top brands turn customer obsessions into cultural marketing gold.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, wearing a modern startup hoodie. Foreground features a glowing transparent data screen. Midground subject standing inside a technology command center looking directly at the camera. Background shows ambient blue server rack lights. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "CHATGPT *ADS* RISE",
+          "content": "Conversational ads are changing how brands reach buyers.\n\nOpenAI is expanding sponsored placements inside chat experiences.\n\nUnlike traditional search ads, these appear within an ongoing research conversation.\n\nHere is what you need to know:\n\n1. Context Matters Most\nAds match the exact intent of the user's current question, not just a static keyword.\n\n2. Early Adopter Perks\nPlatforms are offering heavy ad credits right now to encourage testing.\n\n3. Focus on Solutions\nWrite ad copy that answers specific customer problems rather than pushing hard pitches.\n\nHave you tested conversational ads yet?\n\n📌 Source: HubSpot Marketing (\"ChatGPT Ads explained: Targeting, budgeting, and creative\")\n\n#ArtificialIntelligence #DigitalAds #FutureOfMarketing #MarTech",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "ChatGPT Ads explained: Targeting, budgeting, and creative",
+          "imageHeadline": "CHATGPT *ADS* RISE",
+          "imageSubtext": "How sponsored conversational placements change digital advertising and brand discovery.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/manage-chatgpt-ads"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Business Strategist",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, wearing a white shirt with rolled sleeves. Foreground features a sleek glass desk with notes. Midground subject standing in an innovation lab presenting data on a large screen. Background features minimalist architectural elements and soft ambient lighting. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "BUILD *AI WORKFLOWS*",
+          "content": "Most teams struggle to scale AI tools across daily operations.\n\nAdopting standalone apps is easy, but connecting them into repeatable workflows is where the real value lives.\n\nHere is a simple 3-step blueprint to build your AI workflow:\n\n1. Map Bottlenecks\nFind repetitive manual tasks slowing down your marketing team each week.\n\n2. Connect Data Sources\nLink your CRM and analytics tools directly into your AI workflow builder.\n\n3. Test and Refine\nRun pilot tests with small teams before rolling out automation company-wide.\n\nWhat is your team's favorite AI tool right now?\n\n📌 Source: HubSpot Marketing (\"What is an AI workflow builder, and how do you use one?\")\n\n#WorkflowAutomation #Productivity #AIIntegration #MarketingOperations",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "What is an AI workflow builder, and how do you use one?",
+          "imageHeadline": "BUILD *AI WORKFLOWS*",
+          "imageSubtext": "Turn individual AI use cases into scalable everyday marketing processes.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "GET WORKFLOW",
+          "sourceUrl": "https://blog.hubspot.com/marketing/ai-workflow-builder"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-09",
     "category": "marketing",
     "posts": [
