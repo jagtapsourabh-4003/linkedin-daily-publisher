@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-12",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "University Chancellor",
+        "layoutFamily": "split-right",
+        "colorPalette": "Royal Gold",
+        "characterRole": "University Chancellor",
+        "environment": "Modern university campus",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Formal university attire",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, wearing formal university attire. Midground subject standing inside a modern university campus, with an out-of-focus brick wall and campus greenery in the foreground. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Retailers are becoming media networks.",
+          "content": "Retailers are becoming media networks.\n\nLowe's just proved physical and digital storefronts double as high-margin ad spaces. Their retail media network is marching toward a massive $1 billion milestone.\n\nHere is what this means for modern brand strategy:\n\n1. Own your data: First-party shopper data is now more valuable than third-party cookies ever were.\n\n2. Monetize traffic: Every square foot of digital and physical real estate can drive secondary revenue.\n\n3. Partner early: Align your brand with merchant networks before ad space costs skyrocket.\n\nHow is your team adapting to retail media expansion?\n\n📌 Source: Adweek (\"Lowe's Is Targeting a $1 Billion Ad Business\")\n\n#RetailMedia #BrandStrategy #AdvertisingTrends #MarketingNews",
+          "sourceName": "Adweek",
+          "sourceArticle": "Lowe's Is Targeting a $1 Billion Ad Business",
+          "imageHeadline": "RETAIL MEDIA *BOOM*",
+          "imageSubtext": "Merchant networks turn customer traffic into billion-dollar ad platforms.",
+          "badgeText": "MARKETING STRATEGY & NEWS",
+          "ctaText": "READ FULL REPORT",
+          "sourceUrl": "https://www.adweek.com/commerce/lowes-is-targeting-a-1-billion-ad-business/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Startup Founder",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Startup Founder",
+        "environment": "Startup hub",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, wearing a smart casual blazer. Midground subject presenting inside a vibrant startup hub, with a blurred whiteboard and modern desk setup in the foreground. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Text messages get read fast.",
+          "content": "Text messages get read fast.\n\nThat makes SMS marketing easy to break if you abuse the channel. A solid text strategy requires clear consent before sending.\n\nBuild a high-converting SMS workflow using these three steps:\n\n1. Permission first: Never message anyone without clear, explicit opt-in consent.\n\n2. Value early: Keep early texts focused on exclusive utility or welcome offers.\n\n3. Prove value: Track revenue per text to ensure the channel drives actual profit.\n\nWhat is your current SMS conversion rate?\n\n📌 Source: HubSpot Marketing (\"SMS marketing strategy: From consent to conversion [2026]\")\n\n#SMSMarketing #ConversionRate #GrowthPlaybook #MarketingStrategy",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "SMS marketing strategy: From consent to conversion [2026]",
+          "imageHeadline": "MASTER *SMS* GROWTH",
+          "imageSubtext": "From explicit consent to high-converting customer text journeys.",
+          "badgeText": "MARKETING PLAYBOOK",
+          "ctaText": "VIEW FRAMEWORK",
+          "sourceUrl": "https://blog.hubspot.com/marketing/sms-marketing-strategy"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Podcast Host",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "Turtleneck with blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, wearing a turtleneck with blazer. Midground subject sitting at a desk inside a professional podcast studio, with a studio microphone out of focus in the foreground. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Treat social shops like real stores.",
+          "content": "Treat social shops like real stores.\n\nUlta Beauty stopped treating TikTok Shop like a simple distribution channel. They built a human-first strategy that connects real fans with real products.\n\nHere is what we can learn from their approach:\n\n1. Human connection: Let real people lead your product storytelling.\n\n2. Native context: Do not copy-paste traditional ads into interactive shopping feeds.\n\n3. Community focus: Build genuine brand affinity before pushing direct sales.\n\nHow does your brand approach social commerce?\n\n📌 Source: Adweek (\"Why Ulta Beauty Is Leading With a Human AI Strategy ft. Kelly Mahoney\")\n\n#SocialCommerce #BrandStrategy #ConsumerPsychology #TikTokShop",
+          "sourceName": "Adweek",
+          "sourceArticle": "Why Ulta Beauty Is Leading With a Human AI Strategy ft. Kelly Mahoney",
+          "imageHeadline": "HUMAN *SOCIAL* COMMERCE",
+          "imageSubtext": "Why Ulta stopped treating social channels like basic distribution boxes.",
+          "badgeText": "WORLD OF MARKETING",
+          "ctaText": "READ ANALYSIS",
+          "sourceUrl": "https://www.adweek.com/brand-marketing/why-ulta-beauty-is-leading-with-a-human-ai-strategy-ft-kelly-mahoney/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "asymmetrical-grid",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, wearing a modern startup hoodie. Midground subject looking at camera inside a technology command center, with glowing server racks softly blurred in the foreground. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI search results change constantly.",
+          "content": "AI search results change constantly.\n\nIf your brand appears in ChatGPT today, it might vanish tomorrow for the exact same prompt. This happens because AI tools rely on probabilistic generation rather than static keyword matching.\n\nHere is how to stabilize your AI search visibility:\n\n1. Broaden citations: Build brand mentions across diverse trusted authority sites.\n\n2. Monitor sentiment: Track how third-party platforms describe your core offerings.\n\n3. Stop chasing keywords: Focus on comprehensive topical authority instead.\n\nHow do you track your brand inside AI answers?\n\n📌 Source: HubSpot Marketing (\"Probabilistic vs. deterministic AI: Why AI answers change\")\n\n#AISearch #FutureOfSearch #MarketingTech #ArtificialIntelligence",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Probabilistic vs. deterministic AI: Why AI answers change",
+          "imageHeadline": "PROBABILISTIC *AI SEARCH*",
+          "imageSubtext": "Why AI answers shift and how to secure brand visibility.",
+          "badgeText": "AI MARKETING CONCEPT",
+          "ctaText": "EXPLORE INSIGHTS",
+          "sourceUrl": "https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Innovation Lab Researcher",
+        "layoutFamily": "layered-depth",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Researcher",
+        "environment": "Innovation lab",
+        "cameraStyle": "Over-the-shoulder",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, wearing a white shirt with rolled sleeves. Midground subject working over-the-shoulder inside an innovation lab, with futuristic glass panels and lab equipment in the foreground. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Agentic buying is here.",
+          "content": "Agentic buying is here.\n\nWPP's CTO notes that autonomous purchasing agents are now a commercial reality. The challenge is no longer technical execution, but figuring out where brands position themselves.\n\nHere is how marketing teams can prepare for agentic commerce:\n\n1. Target intellectual property: Optimize your brand assets so AI agents recognize your unique value.\n\n2. Simplify data feeds: Ensure product specs and pricing are cleanly readable by machine scrapers.\n\n3. Protect margins: Design products that resist pure commodity-based agent auctions.\n\nIs your marketing stack ready for autonomous buying agents?\n\n📌 Source: Digiday (\"‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one\")\n\n#AIWorkflow #AgenticAI #MarketingAutomation #FutureOfWork",
+          "sourceName": "Digiday",
+          "sourceArticle": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
+          "imageHeadline": "AGENTIC *BUYING* SHIFT",
+          "imageSubtext": "Why autonomous purchasing agents change commercial brand strategy forever.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "GET WORKFLOW",
+          "sourceUrl": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-11",
     "category": "ai",
     "posts": [
