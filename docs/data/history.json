@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-13",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Creative workspace",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Strategy Consultant in a Creative workspace, Half-body portrait, Smart casual blazer, professional lighting with warm tones. Foreground out-of-focus desk plant, midground subject, background modern art studio wall. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "REALITY *CHECK*",
+          "content": "Real-world marketing rules changed.\n\nThrowing an in-person event is easy.\n\nThe hard part starts after the party ends.\n\n1. Follow up within 24 hours.\n2. Convert leads before hype fades.\n3. Track real revenue, not just smiles.\n\nHow do you keep momentum alive after your events?\n\n📌 Source: Digiday (\"Future of Marketing Briefing: Throwing the IRL party is the easy part for brands now\")\n\n#MarketingStrategy #EventMarketing #BrandGrowth #BusinessTips",
+          "sourceName": "Digiday",
+          "sourceArticle": "Future of Marketing Briefing: Throwing the IRL party is the easy part for brands now",
+          "imageHeadline": "EVENTS *END* NOW",
+          "imageSubtext": "The hard part of brand marketing starts after the party.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/future-of-marketing-briefing-throwing-the-irl-party-is-the-easy-part-for-brands-now/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Keynote Speaker on an Auditorium stage, Speaking on stage, Conference speaker outfit, dramatic stage lighting. Foreground out-of-focus microphone stand, midground subject, background darkened auditorium seats. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "STRATEGY *FIRST*",
+          "content": "Stop treating software as your core strategy.\n\nTools are only good for execution.\n\nThey cannot decide your brand identity.\n\n1. Define your exact target audience first.\n2. Write down what your brand stands for.\n3. Let software handle execution only.\n\nWhat is your core brand value today?\n\n📌 Source: Digiday (\"AI is not a strategy, but making good choices can be\")\n\n#BrandStrategy #GrowthPlaybook #BusinessAdvice #MarketingTips",
+          "sourceName": "Digiday",
+          "sourceArticle": "AI is not a strategy, but making good choices can be",
+          "imageHeadline": "STRATEGY *BEATS* TOOLS",
+          "imageSubtext": "Software executes work but cannot define your core brand values.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://digiday.com/sponsored/ai-strategy-2027-planning/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Luxury business casual",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Business Coach in a Coffee shop workspace, Close-up portrait, Luxury business casual, warm natural window light. Foreground out-of-focus ceramic coffee cup, midground subject, background softly blurred cafe interior. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "FUNKY *FLAVORS*",
+          "content": "Great campaigns turn ordinary products into art.\n\nLook at how top brands make at-home coffee fun.\n\nThey use bold colors and catchy music.\n\n1. Find the hidden fun in your product.\n2. Pair visuals with high-energy music.\n3. Make your ads look good enough to eat.\n\nHow do you make your boring product fun?\n\n📌 Source: Marketing Dive (\"Campaign Trail: Dunkin’ brings funky flavor to at-home coffee category\")\n\n#BrandCampaign #ConsumerPsychology #CreativeDesign #Marketing",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Campaign Trail: Dunkin’ brings funky flavor to at-home coffee category",
+          "imageHeadline": "MAKE *FLAVOR* POP",
+          "imageSubtext": "Turning everyday products into delightful treats with bold creative design.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. AI Consultant in a Technology command center, Looking at camera, Modern startup hoodie, cool blue ambient monitor glow. Foreground out-of-focus glass terminal screen, midground subject, background glowing server racks. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI *SEARCH* SHIFT",
+          "content": "AI search tools do not just fetch answers.\n\nThey run multiple hidden searches behind the scenes.\n\nThis is called query fan-out.\n\n1. Understand how AI engines gather sources.\n2. Optimize your content for multi-angle queries.\n3. Answer specific customer questions clearly.\n\nAre you ready for AI-driven search results?\n\n📌 Source: HubSpot Marketing (\"What is query fan-out? A marketer's guide to how AI search picks sources\")\n\n#AISearch #MarketingTrends #ContentStrategy #FutureOfWork",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "What is query fan-out? A marketer's guide to how AI search picks sources",
+          "imageHeadline": "AI *FAN OUT*",
+          "imageSubtext": "How modern AI search engines quietly run multiple queries before answering.",
+          "badgeText": "AI UPDATE",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://blog.hubspot.com/marketing/query-fan-out"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Strategy Consultant in an Innovation lab, Presentation shot, Navy business suit, clean professional studio lights. Foreground out-of-focus collaborative whiteboard, midground subject, background modern experimental workspace. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "FIX *LEAD* DROPS",
+          "content": "Fewer leads do not mean your strategy is broken.\n\nBuyer habits are shifting toward automated tools.\n\n1. Audit your current lead capture flow.\n2. Adapt pages for AI-driven discovery.\n3. Make contact paths simpler than ever.\n\nHow has your lead generation changed this year?\n\n📌 Source: HubSpot Marketing (\"Lead generation challenges in the age of AI search\")\n\n#LeadGeneration #AIWorkflow #MarketingAutomation #GrowthHacks",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Lead generation challenges in the age of AI search",
+          "imageHeadline": "FIX *LEADS* NOW",
+          "imageSubtext": "Adapt your customer acquisition funnels for changing digital buying habits.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-12",
     "category": "marketing",
     "posts": [
