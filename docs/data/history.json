@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-14",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-right",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, and black thick-framed glasses, wearing a sharp navy business suit, sitting with a friendly confident expression in an executive boardroom with a blurred glass conference table in the foreground and a sleek corporate office window in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "CEOs are questioning your budget.",
+          "content": "CEOs are questioning your budget.\n\nA new report reveals under a third of CMOs believe their funding matches today's challenges.\n\nWhile we see massive business impact, leadership often sees only costs.\n\nTo bridge this gap:\n1. Tie every campaign directly to revenue growth.\n2. Translate marketing wins into simple financial metrics.\n3. Show the exact cost of losing market share.\n\nHow do you prove your value to your CEO?\n\n📌 Source: Marketing Dive (\"CMOs see marketing’s business impact grow. CEOs aren’t so sure.\")\n\n#MarketingStrategy #CMO #BusinessGrowth #Leadership",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "CMOs see marketing’s business impact grow. CEOs aren’t so sure.",
+          "imageHeadline": "PROVE YOUR *VALUE*",
+          "imageSubtext": "Translate marketing impact into clear financial metrics for leadership.",
+          "badgeText": "MARKETING STRATEGY & NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/cmos-see-marketings-business-impact-grow-ceos-arent-so-sure/876840/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, and black thick-framed glasses, wearing a conference speaker outfit, standing with a friendly confident expression on an auditorium stage with an out-of-focus microphone stand in the foreground and a warm glowing presentation backdrop in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Stop guessing what people want.",
+          "content": "Stop guessing what people want.\n\nFinding trending topics used to take weeks of manual research and guesswork.\n\nNow you can spot real audience interest instantly using updated platform data insights.\n\nHere is a simple 3-step playbook:\n1. Check platform insights dashboards weekly.\n2. Look for rising content themes in your niche.\n3. Create content answering those exact questions.\n\nWhat is your go-to source for trend research?\n\n📌 Source: Marketing Dive (\"Sociable: YouTube launches platform insights dashboard\")\n\n#ContentStrategy #TrendAnalysis #MarketingTips #GrowthHacks",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Sociable: YouTube launches platform insights dashboard",
+          "imageHeadline": "FIND TRENDING *TOPICS*",
+          "imageSubtext": "Use data dashboards to discover what your audience wants.",
+          "badgeText": "MARKETING FRAMEWORK PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://www.marketingdive.com/news/youtube-launches-platform-insights-dashboard/876990/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, and black thick-framed glasses, wearing a smart casual blazer, sitting with a friendly confident expression at a coffee shop workspace with a blurred coffee cup in the foreground and a warm wooden interior in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Creators sold $1 billion.",
+          "content": "Creators sold $1 billion.\n\nThat was the staggering result of a single shopping campaign on TikTok last month.\n\nShoppers no longer want traditional ads; they buy directly from trusted creators.\n\nHere is how to adapt your brand:\n1. Partner with niche creators who match your values.\n2. Make your products easy to buy right inside social apps.\n3. Build authentic community trust over polished corporate messaging.\n\nHave you tried shopping directly on social media yet?\n\n📌 Source: Marketing Dive (\"Creators drive $1B in sales on TikTok Shop during Black Friday campaign\")\n\n#SocialCommerce #CreatorEconomy #TikTokShop #DigitalMarketing",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+          "imageHeadline": "CREATORS DRIVE *SALES*",
+          "imageSubtext": "How social commerce is reshaping modern consumer buying habits.",
+          "badgeText": "WORLD OF MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, and black thick-framed glasses, wearing a modern startup hoodie, looking directly at the camera with a friendly confident expression inside a technology command center with glowing server lights in the background and a sleek glass desk in the foreground. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI agents are buying ads.",
+          "content": "AI agents are buying ads.\n\nMedia buying is shifting from human clicks to automated agent decisions.\n\nThis means your target audience might soon be an algorithm rather than a human.\n\nTo prepare your brand:\n1. Ensure your product data is clean and easy for bots to read.\n2. Focus on clear value propositions that AI can evaluate instantly.\n3. Keep human connection alive in your creative storytelling.\n\nAre you ready for AI-driven media buying?\n\n📌 Source: Digiday (\"Are agencies retaking control of programmatic just to hand it to AI agents?\")\n\n#AgenticAI #ProgrammaticAds #FutureOfWork #MarketingTech",
+          "sourceName": "Digiday",
+          "sourceArticle": "Are agencies retaking control of programmatic just to hand it to AI agents?",
+          "imageHeadline": "AI BUYS *ADS*",
+          "imageSubtext": "How autonomous agents are taking over media buying decisions.",
+          "badgeText": "AI MARKETING CONCEPT",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, and black thick-framed glasses, wearing a crisp white shirt with rolled sleeves, gesturing toward a digital screen in an innovation lab with out-of-focus blueprints in the foreground and a bright collaborative team space in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Edit videos with simple prompts.",
+          "content": "Edit videos with simple prompts.\n\nVideo editing used to require hours of manual timeline cutting and audio syncing.\n\nNew conversational AI tools let you organize footage just by chatting.\n\nHere is a simple workflow to try:\n1. Upload your raw interview clips into the tool.\n2. Type a prompt to remove dead air and silences.\n3. Ask the AI to group clips by key talking points.\n\nHow do you save time on video production?\n\n📌 Source: Social Media Today (\"YouTube tests conversational AI editing tools\")\n\n#AIWorkflow #VideoEditing #ContentCreation #Productivity",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "YouTube tests conversational AI editing tools",
+          "imageHeadline": "CHAT TO *EDIT*",
+          "imageSubtext": "How conversational AI tools streamline your video editing workflow.",
+          "badgeText": "AI MARKETING WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.socialmediatoday.com/news/youtube-tests-conversational-ai-editing-tools/877032/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-13",
     "category": "marketing",
     "posts": [
