@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-15",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "University Chancellor",
+        "layoutFamily": "split-right",
+        "colorPalette": "Royal Gold",
+        "characterRole": "University Chancellor",
+        "environment": "Modern university campus",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Formal university attire",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in formal university attire. Posed in modern university campus with a brick wall foreground, university chancellor in midground, and blurred campus green background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Agency fees are shrinking fast.",
+          "content": "Agency fees are shrinking fast.\n\nSmart companies are moving marketing work in-house.\n\nLower AI software costs make it easy to manage basic tasks internally.\n\nCMOs are redirecting those heavy retainers into direct media buys instead.\n\n1. Review your current agency contracts today.\n2. Identify repetitive tasks you can run using in-house AI tools.\n3. Reallocate saved budget straight into high-performing media channels.\n\nHow is your team adapting to changing agency partnerships?\n\n📌 Source: Digiday (\"AI is giving in-house marketing teams a bigger role – and agency fees are paying the price\")\n\n#InHouseMarketing #MarketingTrends #AdSpend #BusinessGrowth",
+          "sourceName": "Digiday",
+          "sourceArticle": "AI is giving in-house marketing teams a bigger role – and agency fees are paying the price",
+          "imageHeadline": "CUT *AGENCY* FEES",
+          "imageSubtext": "Bring work in-house and fund real media growth.",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/ai-is-giving-in-house-marketing-teams-a-bigger-role-and-agency-fees-are-paying-the-price/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Startup Founder",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Startup Founder",
+        "environment": "Startup hub",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in smart casual blazer. Posed in startup hub with a glass whiteboard foreground, startup founder in midground, and blurred tech incubator background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Stop guessing your ad performance.",
+          "content": "Stop guessing your ad performance.\n\nBasic click metrics miss the real picture.\n\nTo prove value, connect impressions straight to actual revenue deals.\n\n1. Combine ad platform data with your CRM customer records.\n2. Track what users do on your website after clicking.\n3. Measure pipeline contribution rather than vanity metrics.\n\nHow do you measure your actual ad ROI?\n\n📌 Source: HubSpot Marketing (\"How to create advanced marketing performance reports in HubSpot\")\n\n#MarketingAnalytics #ROI #GrowthStrategy #BusinessMetrics",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to create advanced marketing performance reports in HubSpot",
+          "imageHeadline": "PROVE *REAL* ROI",
+          "imageSubtext": "Connect campaign impressions directly to business revenue.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Podcast Host",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "Turtleneck with blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in turtleneck with blazer. Posed in podcast studio with an out-of-focus microphone foreground, podcast host in midground, and warm acoustic studio background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Product quality is not enough.",
+          "content": "Product quality is not enough.\n\nA great product cannot carry a weak brand experience forever.\n\nCustomers buy into the complete emotional story you build around them.\n\n1. Audit your customer touchpoints for consistency.\n2. Align your core values with real consumer needs.\n3. Design memorable experiences that spark genuine word-of-mouth.\n\nWhat is your favorite brand experience right now?\n\n📌 Source: Adweek (\"Why Most Brand Rules Are Made Up ft. Hanna Andersson’s Grace Wong\")\n\n#BrandStrategy #CustomerExperience #MarketingStrategy #ConsumerPsychology",
+          "sourceName": "Adweek",
+          "sourceArticle": "Why Most Brand Rules Are Made Up ft. Hanna Andersson’s Grace Wong",
+          "imageHeadline": "FIX *BRAND* EXPERIENCE",
+          "imageSubtext": "Great products still need unforgettable brand experiences.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.adweek.com/brand-marketing/why-most-brand-rules-are-made-up-ft-hanna-anderssons-grace-wong/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "asymmetrical-grid",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in modern startup hoodie. Posed in technology command center with glowing server lights foreground, AI consultant in midground, and digital display wall background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Fix your AI hallucination problem.",
+          "content": "Fix your AI hallucination problem.\n\nGenerative AI tools often make things up because they lack real facts.\n\nGrounding connects your AI tool to trusted, verified company documents.\n\n1. Connect your AI assistant to approved internal databases.\n2. Restrict answers to verified source material only.\n3. Test outputs regularly for accuracy and relevance.\n\nHow do you keep your AI tools accurate?\n\n📌 Source: HubSpot Marketing (\"Grounding AI: What it is and why marketers should care\")\n\n#ArtificialIntelligence #AIStrategy #MarketingTech #DataAccuracy",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Grounding AI: What it is and why marketers should care",
+          "imageHeadline": "GROUND YOUR *AI*",
+          "imageSubtext": "Connect AI systems to verified data sources for accuracy.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://blog.hubspot.com/marketing/grounding-ai"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Innovation Lab Researcher",
+        "layoutFamily": "layered-depth",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Researcher",
+        "environment": "Innovation lab",
+        "cameraStyle": "Over-the-shoulder",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in white shirt with rolled sleeves. Posed in innovation lab with lab equipment foreground, researcher in midground, and sleek workstation background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Track your AI ads correctly.",
+          "content": "Track your AI ads correctly.\n\nNew chat ad channels require clear attribution models.\n\nDo not rely on clicks alone to judge if your budget works.\n\n1. Pull native performance data from ad manager dashboards.\n2. Cross-reference clicks with website traffic metrics.\n3. Review CRM records to track downstream customer purchases.\n\nAre you testing conversational ad formats yet?\n\n📌 Source: HubSpot Marketing (\"How to measure ChatGPT ads before you scale budget\")\n\n#DigitalAdvertising #AdTech #MarketingWorkflow #PerformanceMarketing",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to measure ChatGPT ads before you scale budget",
+          "imageHeadline": "MEASURE *AI* ADS",
+          "imageSubtext": "Track post-click conversions before scaling your budgets.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/chatgpt-ads-measurement"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-14",
     "category": "marketing",
     "posts": [
