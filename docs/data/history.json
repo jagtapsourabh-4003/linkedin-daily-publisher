@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-17",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-right",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Business Advisor",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression. Wearing a navy business suit. Positioned in the midground of an executive boardroom. In the foreground, an out-of-focus glass screen reflects light. In the background, a modern cityscape is visible through large windows. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "SUPER BOWL *RETURN*",
+          "content": "Super Bowl ads used to be taboo for steady packaged goods. Now, legacy brands are stepping back onto the big stage.\n\nBig ad budgets are back in the spotlight. Brands want guaranteed cultural mass attention.\n\n1. Target cultural moments where entire households tune in together.\n2. Balance massive reach with clever digital tie-ins.\n3. Measure long-term brand recall over quick spikes.\n\nAre big game ads still worth the massive price tag today?\n\n📌 Source: Digiday (\"Why Cheerios is returning to the Super Bowl after 13 years away\")\n\n#Advertising #MarketingStrategy #BrandBuilding #SuperBowl",
+          "sourceName": "Digiday",
+          "sourceArticle": "Why Cheerios is returning to the Super Bowl after 13 years away",
+          "imageHeadline": "SUPER BOWL *RETURN*",
+          "imageSubtext": "Legacy brands return to big game advertising for mass reach.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/why-cheerios-is-returning-to-the-super-bowl-after-13-years-away/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Business Coach",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression. Wearing a conference speaker outfit. Positioned in the midground on an auditorium stage speaking to an audience. In the foreground, an out-of-focus microphone stand. In the background, warm stage spotlights and blurred seating. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "FIX YOUR *AEO SETUP*",
+          "content": "Traditional search engine optimization is changing fast. Answer engines want simple direct answers.\n\nIf ChatGPT cannot quote your product clearly, your brand stays invisible to buyers.\n\n1. Audit what answer engines say when asked about your niche.\n2. Rewrite web content into clear question-and-answer formats.\n3. Track citation volatility to see which sources win.\n\nHow often do you test your brand visibility in AI answers?\n\n📌 Source: HubSpot Marketing (\"How to prioritize your AEO recommendations without guessing\")\n\n#AEO #SEO #ContentStrategy #DigitalMarketing",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to prioritize your AEO recommendations without guessing",
+          "imageHeadline": "FIX YOUR *AEO SETUP*",
+          "imageSubtext": "Optimize your content so answer engines recommend your brand.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://blog.hubspot.com/marketing/prioritize-aeo-recommendations"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Startup Founder",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression. Wearing a smart casual blazer. Positioned in the midground inside a cozy coffee shop workspace. In the foreground, out-of-focus coffee cups and wooden table grain. In the background, soft warm bokeh of shop interiors. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "UNPLUG FOR *GROWTH*",
+          "content": "Consumers are drowning in endless digital screens. Smart brands are sending physical mail to cut through.\n\nReal tangible mail creates a physical break from digital fatigue.\n\n1. Send quarterly physical newsletters or surprise mailers.\n2. Pair offline rewards with simple online perks.\n3. Make physical touchpoints feel personal and valuable.\n\nWould you open a snail mail club from your favorite brand?\n\n📌 Source: Marketing Dive (\"Corona boosts nonalcoholic brand with Dry January snail mail club\")\n\n#BrandStrategy #DirectMail #ConsumerExperience #Marketing",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Corona boosts nonalcoholic brand with Dry January snail mail club",
+          "imageHeadline": "UNPLUG FOR *GROWTH*",
+          "imageSubtext": "Offline mailers beat digital fatigue for modern consumer brands.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/corona-boosts-non-alcoholic-brand-with-dry-january-snail-mail-club/877277/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "asymmetrical-grid",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression. Wearing a modern startup hoodie. Positioned in the midground inside a technology command center. In the foreground, an out-of-focus server rack edge with glowing blue lights. In the background, large interactive data visualization screens. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AGENTIC *BUYING* SHIFT",
+          "content": "Media buying is shifting from manual clicks to automated agents. Software agents will soon purchase media for us.\n\nAgencies are automating campaign setups to prep for agentic systems.\n\n1. Standardize your campaign parameters for machine readability.\n2. Test automated bidding tools on smaller budget pools.\n3. Shift team focus from execution to strategy supervision.\n\nIs your marketing stack ready for autonomous agents?\n\n📌 Source: Digiday (\"Dentsu is automating YouTube campaign set-up to lay the groundwork for agentic buying\")\n\n#ArtificialIntelligence #MediaBuying #MarketingTech #FutureOfWork",
+          "sourceName": "Digiday",
+          "sourceArticle": "Dentsu is automating YouTube campaign set-up to lay the groundwork for agentic buying",
+          "imageHeadline": "AGENTIC *BUYING* SHIFT",
+          "imageSubtext": "Automated software agents are taking over campaign media activation.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/media-buying/dentsu-is-automating-youtube-campaign-set-up-to-lay-the-groundwork-for-agentic-buying/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Innovation Lab Researcher",
+        "layoutFamily": "layered-depth",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Researcher",
+        "environment": "Innovation lab",
+        "cameraStyle": "Over-the-shoulder",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression. Wearing a white shirt with rolled sleeves. Positioned in the midground inside an innovation lab workspace. In the foreground, an out-of-focus digital tablet showing wireframe prompts. In the background, sleek testing equipment and green indoor plants. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "BUILD *CUSTOM* AGENTS",
+          "content": "Most marketing teams now use AI agents daily. Building custom agents helps automate repetitive tasks easily.\n\nCustom agents save hours of manual data sorting and testing.\n\n1. Map out one repetitive weekly marketing task.\n2. Define clear inputs and expected outputs for your agent.\n3. Test the agent with a small pilot project before scaling.\n\nWhat repetitive task will you automate with AI this week?\n\n📌 Source: HubSpot Marketing (\"Custom AI agents: How to build, test, and deploy them\")\n\n#AIAgents #MarketingWorkflow #Productivity #Automation",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Custom AI agents: How to build, test, and deploy them",
+          "imageHeadline": "BUILD *CUSTOM* AGENTS",
+          "imageSubtext": "Automate routine marketing workflows with custom AI assistants.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://blog.hubspot.com/marketing/custom-ai-agents"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-16",
     "category": "ai",
     "posts": [
