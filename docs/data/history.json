@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-18",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-right",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Business Advisor",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, acting as a Business Advisor in an Executive boardroom, wearing a Navy business suit, posed in a Half-body portrait. Foreground features an out-of-focus glass screen with blurred reflections, midground subject is the advisor with a confident pose, background shows a modern high-rise boardroom with soft window light, shallow depth of field, cinematic. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "THC *PIVOT* SHIFT",
+          "content": "THC *PIVOT* SHIFT\n\nWhen rules change overnight, brands have to adapt fast.\n\nFederal hemp bans just forced THC beverage makers out of standard shops.\n\nThe winners are finding new channels to reach buyers.\n\n1. Move direct-to-consumer online.\n2. Build strong community trust early.\n3. Focus on clear product education.\n\nHow is your brand handling sudden rules shifts?\n\n📌 Source: Digiday (\"How THC brands are pivoting following the federal hemp ban\")\n\n#MarketingNews #BrandStrategy #BusinessGrowth #DirectToConsumer",
+          "sourceName": "Digiday",
+          "sourceArticle": "How THC brands are pivoting following the federal hemp ban",
+          "imageHeadline": "THC *PIVOT* SHIFT",
+          "imageSubtext": "How modern beverage brands survive sudden regulatory rule changes.",
+          "badgeText": "MARKETING STRATEGY & NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/how-thc-brands-are-pivoting-following-the-federal-hemp-ban/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Business Coach",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, acting as a Business Coach on an Auditorium stage, wearing a Conference speaker outfit, posed in a Speaking on stage. Foreground features an out-of-focus microphone stand, midground subject is the speaker gesturing naturally, background shows dark theater seats with warm stage spotlight, shallow depth of field, cinematic. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "FIX *VISIBILITY* GAPS",
+          "content": "FIX *VISIBILITY* GAPS\n\nBuyers are asking AI for product recommendations.\n\nIf your brand is missing, you lose sales silently.\n\nMost teams have no idea they are invisible.\n\n1. Audit top AI search engines for your category.\n2. Publish original proprietary data online.\n3. Monitor where citation sources link.\n\nHow do you track your brand in AI search?\n\n📌 Source: HubSpot Marketing (\"Why your brand is invisible in AI-generated answers\")\n\n#AEO #MarketingStrategy #GrowthPlaybook #SearchEngineOptimization",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Why your brand is invisible in AI-generated answers",
+          "imageHeadline": "FIX *VISIBILITY* GAPS",
+          "imageSubtext": "Simple steps to make sure AI engines recommend your brand.",
+          "badgeText": "MARKETING FRAMEWORK PLAYBOOK",
+          "ctaText": "GET PLAYBOOK",
+          "sourceUrl": "https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Startup Founder",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, acting as a Startup Founder in a Coffee shop workspace, wearing a Smart casual blazer, posed in a Close-up portrait. Foreground features an out-of-focus coffee cup on a wooden table, midground subject is the founder smiling warmly, background shows warm café lights and indoor plants, shallow depth of field, cinematic. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "NOSTALGIA *MARKETING* WINS",
+          "content": "NOSTALGIA *MARKETING* WINS\n\nBrands love recreating old viral moments.\n\nChipotle just brought back a fan request from 2013.\n\nConnecting past jokes to modern campaigns builds massive community love.\n\n1. Listen to old customer requests.\n2. Partner with creators who share your history.\n3. Keep your brand voice playful.\n\nWhat old brand memory would you revive?\n\n📌 Source: Marketing Dive (\"Chipotle helps filmmaker Nathan Fielder fulfill 2013 social media ask\")\n\n#BrandStrategy #MarketingTrends #CreativeCampaigns #SocialMedia",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Chipotle helps filmmaker Nathan Fielder fulfill 2013 social media ask",
+          "imageHeadline": "NOSTALGIA *MARKETING*",
+          "imageSubtext": "How brands turn old community jokes into viral campaigns.",
+          "badgeText": "WORLD OF MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "asymmetrical-grid",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, acting as an AI Consultant in a Technology command center, wearing a Modern startup hoodie, posed in a Looking at camera. Foreground features an out-of-focus glowing keyboard, midground subject is the consultant looking directly ahead, background shows futuristic blue data servers, shallow depth of field, cinematic. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AGENTIC *BUYING* ERA",
+          "content": "AGENTIC *BUYING* ERA\n\nAI agents are starting to make purchases.\n\nConsumers want tools to buy things for them.\n\nMarketers must now optimize for machine buyers.\n\n1. Make your product data clean and readable for bots.\n2. Focus on clear specs over flashy emotional fluff.\n3. Test how AI models recommend your offers.\n\nAre you ready for AI to buy your products?\n\n📌 Source: Digiday (\"Omnicom Media and consultancy Credera dig into consumer shift and marketer reactions to agents\")\n\n#AIMarketing #FutureOfTech #ArtificialIntelligence #MarketingTrends",
+          "sourceName": "Digiday",
+          "sourceArticle": "Omnicom Media and consultancy Credera dig into consumer shift and marketer reactions to agents",
+          "imageHeadline": "AGENTIC *BUYING* ERA",
+          "imageSubtext": "Why marketing teams must optimize for machine purchasers.",
+          "badgeText": "AI MARKETING CONCEPT",
+          "ctaText": "READ REPORT",
+          "sourceUrl": "https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Innovation Lab Researcher",
+        "layoutFamily": "layered-depth",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Researcher",
+        "environment": "Innovation lab",
+        "cameraStyle": "Over-the-shoulder",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, acting as a Researcher in an Innovation lab, wearing a White shirt with rolled sleeves, posed in a Over-the-shoulder. Foreground features an out-of-focus digital tablet with charts, midground subject is the researcher looking at screens, background shows high-tech laboratory equipment, shallow depth of field, cinematic. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "TRACK *CITATIONS* RIGHT",
+          "content": "TRACK *CITATIONS* RIGHT\n\nAI search engines change their sources often.\n\nThis is called citation volatility.\n\nDo not panic when your brand link shifts.\n\n1. Track monthly trends instead of daily changes.\n2. Check multiple prompt variations for accuracy.\n3. Update your core brand pages with fresh data.\n\nHow do you measure your AI search presence?\n\n📌 Source: HubSpot Marketing (\"LLM citation volatility: What it tells marketers\")\n\n#AIMarketing #Workflow #ContentStrategy #SearchEngineOptimization",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "LLM citation volatility: What it tells marketers",
+          "imageHeadline": "TRACK *CITATIONS*",
+          "imageSubtext": "How to measure brand visibility when AI search sources change.",
+          "badgeText": "AI MARKETING WORKFLOW",
+          "ctaText": "VIEW WORKFLOW",
+          "sourceUrl": "https://blog.hubspot.com/marketing/llm-citation-volatility"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-17",
     "category": "marketing",
     "posts": [
