@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-19",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Business Advisor",
+        "environment": "Creative workspace",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Business Advisor, Creative workspace, Half-body portrait, Smart casual blazer, soft cinematic studio lighting with blue rim light, foreground out-of-focus desk lamp, midground business advisor smiling, background softly blurred modern art workspace. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Creator ads are growing fast.",
+          "content": "Creator ads are growing fast.\n\nBrands love paying creators for authentic content. But keeping your brand look consistent across hundreds of influencer videos is hard.\n\nHere is how to balance creator freedom with strong branding:\n\n1. Set clear visual rules: Give creators a short list of must-have brand elements like specific fonts, colors, or logo placement.\n2. Review the message: Check the script before filming to ensure your core product benefit is crystal clear.\n3. Build reusable templates: Give creators pre-made intro and outro frames so every video ties back to your brand.\n\nHow do you keep your brand consistent with creators?\n\n📌 Source: Digiday (\"Marketers seeking distinctive ads mull limits of creator-led production\")\n\n#CreatorEconomy #MarketingStrategy #BrandBuilding #Advertising",
+          "sourceName": "Digiday",
+          "sourceArticle": "Marketers seeking distinctive ads mull limits of creator-led production",
+          "imageHeadline": "BALANCE *CREATOR* ADS",
+          "imageSubtext": "How top brands protect their visual identity while scaling creator partnerships.",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Keynote Speaker, Auditorium stage, Speaking on stage, Conference speaker outfit, dramatic stage spotlight with green accent hues, foreground blurry podium microphone, midground speaker gesturing towards audience, background dark modern conference hall with glowing lights. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "SMS marketing is evolving.",
+          "content": "SMS marketing is evolving.\n\nText messages get opened instantly. But sending random texts to your entire list destroys your engagement.\n\nHere is a simple framework to upgrade your text messages:\n\n1. Segment your audience: Send texts based on what customers actually bought or browsed last.\n2. Keep it conversational: Write like a helpful friend, not a robotic sales machine.\n3. Add clear value: Give exclusive discounts or early access that people cannot get anywhere else.\n\nWhat is your favorite text message tip?\n\n📌 Source: HubSpot Marketing (\"SMS marketing software compared: 9 tools for 2027\")\n\n#SMSMarketing #GrowthHacking #Ecommerce #CustomerEngagement",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "SMS marketing software compared: 9 tools for 2027",
+          "imageHeadline": "UPGRADE *SMS* GROWTH",
+          "imageSubtext": "Simple steps to turn text messages into predictable sales and loyal customers.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://blog.hubspot.com/marketing/sms-marketing-software"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Business Coach, Coffee shop workspace, Close-up portrait, Smart casual blazer, warm morning sunlight through cafe window, foreground blurred coffee cup, midground smiling coach looking at camera, background cozy rustic coffee shop interior. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Holiday ads need humor.",
+          "content": "Holiday ads need humor.\n\nProcrastinators wait until the absolute last minute to buy gifts. Brands that make fun of this stressful habit win big attention.\n\nHere is why humor works so well for last-minute shoppers:\n\n1. It removes guilt: People feel bad about delaying. Laughing about it makes them feel understood.\n2. It stands out: While everyone else screams sale urgency, humor makes people smile and stop scrolling.\n3. It builds instant trust: Self-aware brands feel more human and approachable.\n\nHow do you use humor in your marketing?\n\n📌 Source: Marketing Dive (\"How Target is tailoring its holiday ads to reach last-minute shoppers\")\n\n#BrandStrategy #HolidayMarketing #ConsumerPsychology #Marketing",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "How Target is tailoring its holiday ads to reach last-minute shoppers",
+          "imageHeadline": "WIN WITH *HUMOR*",
+          "imageSubtext": "Why self-aware holiday campaigns outperform traditional discount messaging every single time.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, AI Consultant, Technology command center, Looking at camera, Modern startup hoodie, cool neon cyan backlighting from large digital screens, foreground blurry glass desk, midground AI consultant looking straight at camera, background futuristic servers and data dashboards. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "ChatGPT wants to help.",
+          "content": "ChatGPT wants to help.\n\nOpenAI is launching new campaigns positioning chatbots as personal daily helpers rather than just writing tools.\n\nHere is how marketers can use this shift:\n\n1. Plan for task integration: Customers now expect AI to handle complete chores, not just draft text.\n2. Focus on convenience: Position your product as the easiest solution for daily friction.\n3. Simplify your user journey: Remove extra steps so AI assistants can recommend your brand instantly.\n\nAre you using AI assistants for daily work?\n\n📌 Source: Marketing Dive (\"ChatGPT vies for a larger role in consumers’ lives with brand campaign\")\n\n#ArtificialIntelligence #AITrends #MarketingInnovation #FutureOfWork",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "ChatGPT vies for a larger role in consumers’ lives with brand campaign",
+          "imageHeadline": "AI AS *HELPER*",
+          "imageSubtext": "How consumer habits are shifting toward conversational assistants for daily tasks.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Strategy Consultant, Innovation lab, Presentation shot, White shirt with rolled sleeves, clean professional office lighting with soft slate blue tones, foreground blurred digital whiteboard frame, midground consultant presenting strategy, background modern innovation lab with design thinking sticky notes. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Promotions get an upgrade.",
+          "content": "Promotions get an upgrade.\n\nTikTok just added an AI promotions agent designed to guide advertisers on budgets and goals automatically.\n\nHere is a simple workflow to test AI campaign agents:\n\n1. Define clear limits: Set strict daily budget caps before letting any AI tool optimize your spending.\n2. Review recommendations weekly: Let the agent suggest target audiences, but keep final approval power.\n3. Test small variations: Run low-budget tests to see if AI targeting beats your manual setup.\n\nWould you let an AI manage your ad budget?\n\n📌 Source: Marketing Dive (\"Sociable: TikTok adds AI-powered promotions agent\")\n\n#AIWorkflow #DigitalMarketing #TikTokAds #MarketingAutomation",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Sociable: TikTok adds AI-powered promotions agent",
+          "imageHeadline": "AUTOMATE *BUDGETS*",
+          "imageSubtext": "A step-by-step workflow for testing AI promotion agents safely on social platforms.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/sociable-tiktok-adds-ai-powered-promotions-agent/886179/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-18",
     "category": "marketing",
     "posts": [
