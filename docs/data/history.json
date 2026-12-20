@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-20",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-left",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Business Advisor",
+        "environment": "Creative workspace",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, and black thick-framed glasses, wearing a smart casual blazer, smiling with a friendly and confident expression as a Business Advisor inside a creative workspace with a modern studio background. Foreground features an out-of-focus desk lamp, midground is the subject, background features soft architectural lines with shallow depth of field. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Agency fees are shrinking fast.",
+          "content": "Agency fees are shrinking fast.\n\nBudgets are shifting.\n\nClients want more in-house control.\n\nHere is how the landscape is changing:\n\n1. In-house teams now handle daily content production faster than ever.\n2. Specialized agency partners are brought in only for high-impact creative direction.\n3. Brand leaders expect measurable returns on every dollar instead of retainer fluff.\n\nHow is your team splitting work between in-house staff and outside partners?\n\n📌 Source: Digiday (\"Future of Marketing Briefing: The year in soundbites, wrapped\")\n\n#MarketingStrategy #BusinessGrowth #AgencyLife #MediaTrends",
+          "sourceName": "Digiday",
+          "sourceArticle": "Future of Marketing Briefing: The year in soundbites, wrapped",
+          "imageHeadline": "CUT *AGENCY* FEES",
+          "imageSubtext": "In-house teams take control of marketing production.",
+          "badgeText": "MARKETING STRATEGY & NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/the-future-of-marketing-briefing-the-year-in-soundbites-wrapped/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, and black thick-framed glasses, wearing a conference speaker outfit, speaking on an auditorium stage with a friendly and confident expression. Foreground features the edge of a wooden podium, midground is the subject speaking, background features a dark theater with warm stage spotlights and shallow depth of field. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Fix your visibility gaps.",
+          "content": "Fix your visibility gaps.\n\nPeople do not search like they used to.\n\nThey ask AI engines for direct answers.\n\nHere is a simple playbook to get noticed:\n\n1. Publish original research and unique data that AI systems cannot copy.\n2. Structure your content with clear answers that automated scrapers love.\n3. Build strong brand mentions across trusted third-party review sites.\n\nHow does your brand appear when someone asks ChatGPT for a recommendation?\n\n📌 Source: HubSpot Marketing (\"The role of unique data and proprietary research in AEO\")\n\n#SEO #ContentMarketing #AEO #GrowthPlaybook",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "The role of unique data and proprietary research in AEO",
+          "imageHeadline": "WIN *AI* SEARCH",
+          "imageSubtext": "Use proprietary research to rank in answer engines.",
+          "badgeText": "MARKETING FRAMEWORK PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://blog.hubspot.com/marketing/original-research-for-aeo"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, and black thick-framed glasses, wearing a smart casual blazer, sitting at a coffee shop workspace with a warm and friendly expression. Foreground features a blurred ceramic coffee cup, midground is the close-up portrait of the subject, background features warm ambient cafe lighting and indoor plants. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Nostalgia marketing wins.",
+          "content": "Nostalgia marketing wins.\n\nPeople love a trip down memory lane.\n\nBrands that bring back old favorites build instant trust.\n\nHere is why this strategy works so well:\n\n1. Familiarity lowers the mental barrier for buyers.\n2. Emotional connections turn casual shoppers into loyal fans.\n3. Shared memories create instant viral conversation online.\n\nWhat brand from your childhood would you love to see return?\n\n📌 Source: Adweek (\"Harry Potter’s Hedwig Flies Across Uber’s Map in a New Ad Feature\")\n\n#BrandStrategy #ConsumerPsychology #Marketing #Nostalgia",
+          "sourceName": "Adweek",
+          "sourceArticle": "Harry Potter’s Hedwig Flies Across Uber’s Map in a New Ad Feature",
+          "imageHeadline": "SPARK *NOSTALGIA*",
+          "imageSubtext": "Why familiar brand partnerships drive massive consumer love.",
+          "badgeText": "WORLD OF MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.adweek.com/commerce/harry-potters-hedwig-flies-across-ubers-map-in-a-new-ad-feature/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, and black thick-framed glasses, wearing a modern startup hoodie, looking directly at the camera with a confident expression inside a technology command center. Foreground features a glowing digital tablet on a sleek desk, midground is the subject, background features glowing server racks and monitors with data streams. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Ground your AI data.",
+          "content": "Ground your AI data.\n\nSmart assistants often guess when they do not know facts.\n\nThis hurts your brand reputation.\n\nHere is how to fix AI hallucinations:\n\n1. Connect your chatbot to verified internal documents only.\n2. Test responses regularly with real user questions.\n3. Add clear fallback options when the system lacks verified data.\n\nHow do you keep your automated customer tools accurate?\n\n📌 Source: HubSpot Marketing / Tech trends (\"Grounding AI: What it is and why marketers should care\")\n\n#ArtificialIntelligence #AIgrowth #MarketingTech #TechTrends",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Grounding AI: What it is and why marketers should care",
+          "imageHeadline": "GROUND *YOUR AI*",
+          "imageSubtext": "Stop hallucinations and build trust with verified data sources.",
+          "badgeText": "AI MARKETING CONCEPT",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://blog.hubspot.com/marketing/original-research-for-aeo"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, and black thick-framed glasses, wearing a white shirt with rolled sleeves, standing in an innovation lab during a presentation shot with a confident expression. Foreground features a glass whiteboard with marker drawings, midground is the subject gesturing toward data cards, background features sleek collaborative workspaces. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Track your AI ads.",
+          "content": "Track your AI ads correctly.\n\nNew automated ad platforms operate differently than old channels.\n\nStandard metrics do not tell the whole story.\n\nHere is a simple workflow to measure performance:\n\n1. Set up unique conversion tracking links for every conversational ad variant.\n2. Monitor customer drop-off points inside chat interfaces daily.\n3. Optimize your ad triggers based on real-time user intent signals.\n\nWhat metric do you trust most when running new digital ad campaigns?\n\n📌 Source: Marketing Dive (\"Marketing salaries reflect AI premium: What the numbers say\")\n\n#AIWorkflow #MarketingAnalytics #AdTech #GrowthHacking",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Marketing salaries reflect AI premium: What the numbers say",
+          "imageHeadline": "TRACK *AI ADS*",
+          "imageSubtext": "Measure performance accurately across conversational ad platforms.",
+          "badgeText": "AI MARKETING WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-19",
     "category": "marketing",
     "posts": [
