@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-22",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "University Chancellor",
+        "layoutFamily": "split-right",
+        "colorPalette": "Dark Forest",
+        "characterRole": "University Chancellor",
+        "environment": "Modern university campus",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Formal university attire",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, University Chancellor dressed in formal university attire, standing against a modern university campus background with out-of-focus brick archways in the foreground and natural light illuminating his face, half-body portrait. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Paywalls kill global reach.",
+          "content": "Paywalls kill global reach.\n\nPlacing massive sporting events behind strict paywalls limits total advertiser reach. It often fails to drive sustainable subscriber growth long-term.\n\n1. Broad visibility beats short-term subscription revenue.\n2. Open access attracts higher-tier brand sponsors.\n3. Keep your core funnel open to scale.\n\nWhat is your take on paywalled live sports?\n\n📌 Source: Marketing Dive (\"Netflix’s World Cup deal could shrink viewership, ad revenue: Forrester\")\n\n#MediaStrategy #Advertising #MarketingNews #BrandGrowth",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Netflix’s World Cup deal could shrink viewership, ad revenue: Forrester",
+          "imageHeadline": "PAYWALLS *KILL* REACH",
+          "imageSubtext": "Open access beats subscription models for scaling ads.",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/netflixs-world-cup-deal-could-shrink-viewership-ad-revenue-forrester/886402/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Startup Founder",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Corporate Navy",
+        "characterRole": "Startup Founder",
+        "environment": "Startup hub",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, Startup Founder dressed in a smart casual blazer, presenting in a vibrant startup hub with a glowing whiteboard in the foreground and collaborative workspaces behind, presentation shot. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Stop guessing what buyers want.",
+          "content": "Stop guessing what buyers want.\n\nModern buyers leave digital traces. Instead of looking backward at past clicks, predict what households will do next.\n\n1. Map household behavioral patterns over individual cookies.\n2. Focus campaigns on predicted future intent.\n3. Align creative timing with real-world triggers.\n\nHow do you track buyer intent today?\n\n📌 Source: Digiday (\"Advertisers are shifting from what consumers did to what households are likely to do next\")\n\n#GrowthPlaybook #MarketingStrategy #DataDriven #ConsumerBehavior",
+          "sourceName": "Digiday",
+          "sourceArticle": "Advertisers are shifting from what consumers did to what households are likely to do next",
+          "imageHeadline": "PREDICT *FUTURE* BUYERS",
+          "imageSubtext": "Shift focus from past clicks to household intent.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Podcast Host",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "Turtleneck with blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, Podcast Host dressed in a turtleneck with blazer, sitting at a desk in a soundproofed podcast studio with an out-of-focus vintage microphone in the foreground and warm acoustic paneling behind. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Nostalgia sells when done right.",
+          "content": "Nostalgia sells when done right.\n\nLegacy brands survive by mining deep consumer memories. Updating old icons requires fresh media experiments.\n\n1. Dig into consumer archives for forgotten favorites.\n2. Pair vintage elements with modern storytelling.\n3. Test new channels to reach younger buyers.\n\nWhat retro brand do you miss the most?\n\n📌 Source: Marketing Dive (\"Inside General Mills’ strategy for keeping nostalgic marketing fresh\")\n\n#BrandStrategy #NostalgiaMarketing #MarketingInsights #ConsumerPsychology",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Inside General Mills’ strategy for keeping nostalgic marketing fresh",
+          "imageHeadline": "NOSTALGIA *WINS* BIG",
+          "imageSubtext": "Revive legacy brand icons with modern media experiments.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/inside-general-mills-strategy-for-keeping-nostalgic-marketing-fresh/886256/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "asymmetrical-grid",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, AI Consultant dressed in a modern startup hoodie, standing in a technology command center with glowing digital screens in the foreground and futuristic servers behind, looking directly at the camera. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI is now your tech stack master.",
+          "content": "AI is now your tech stack master.\n\nChatGPT just dropped tools to connect partner apps like Adobe and Dropbox directly into your workflow.\n\n1. Let AI agents manage cross-platform software.\n2. Reduce time spent switching between marketing tools.\n3. Streamline campaign execution across apps.\n\nWhich app do you want AI to control first?\n\n📌 Source: Marketing Dive (\"ChatGPT releases plug-in designed to help marketers master tech stack\")\n\n#AIMarketing #TechStack #Productivity #MarketingAutomation",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "ChatGPT releases plug-in designed to help marketers master tech stack",
+          "imageHeadline": "MASTER YOUR *TECH STACK*",
+          "imageSubtext": "Connect partner apps directly into your AI workflow.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://www.marketingdive.com/news/chatgpt-releases-plug-in-designed-to-help-marketers-master-tech-stack/886423/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Innovation Lab Researcher",
+        "layoutFamily": "layered-depth",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Researcher",
+        "environment": "Innovation lab",
+        "cameraStyle": "Over-the-shoulder",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, Researcher dressed in a white shirt with rolled sleeves, working in an innovation lab with glass whiteboard notes in the foreground and advanced tech equipment behind, over-the-shoulder camera angle. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Write content for AI and search.",
+          "content": "Write content for AI and search.\n\nContent chunking breaks text into self-contained units that make sense anywhere. It helps answer engines read your work easily.\n\n1. Structure articles into distinct topic blocks.\n2. Keep each section self-contained and clear.\n3. Make your insights easy for bots to quote.\n\nHave you tried content chunking yet?\n\n📌 Source: HubSpot Marketing (\"Content chunking explained: Writing for AI and search\")\n\n#ContentStrategy #SEO #AEO #AIWorkflow",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Content chunking explained: Writing for AI and search",
+          "imageHeadline": "CHUNK FOR *AI SEARCH*",
+          "imageSubtext": "Structure text into self-contained blocks for answer engines.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/chunking-in-ai"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-21",
     "category": "ai",
     "posts": [
