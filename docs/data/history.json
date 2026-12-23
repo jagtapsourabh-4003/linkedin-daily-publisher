@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-23",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-left",
+        "colorPalette": "Corporate Navy",
+        "characterRole": "Strategy Consultant",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male in late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Strategy Consultant. Executive boardroom with large glass windows and polished mahogany table. Half-body portrait. Navy business suit. Soft directional lighting from side window. Foreground: out-of-focus crystal water glass on table, midground subject, background: blurred executive boardroom. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Scale budgets locally.",
+          "content": "Scale budgets locally.\n\nBig retail brands are cutting broad brand spending and moving money down to local markets.\n\nNational reach is losing steam. Local relevance wins.\n\nHere is how to adapt your media plan:\n\n1. Cut national fluff. Put dollars where your core buyers actually live.\n2. Partner with regional creators who hold real local trust.\n3. Tailor offers to neighborhood trends instead of broad demographics.\n\nHow is your team shifting ad spend this quarter?\n\n📌 Source: Marketing Dive (\"Nike slashes brand marketing investment, shifts spend to local level\")\n\n#MarketingStrategy #RetailTrends #MediaPlanning #LocalMarketing",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Nike slashes brand marketing investment, shifts spend to local level",
+          "imageHeadline": "CUT *NATIONAL* SPEND",
+          "imageSubtext": "Why big brands are moving budgets to local markets.",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/nike-slashes-brand-marketing-investment-shifts-spend-to-local-level/886411/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Business Coach",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Business Coach. Auditorium stage with dark wooden floor and professional spotlight. Speaking on stage. Conference speaker outfit. Warm dramatic stage lighting. Foreground: out-of-focus microphone stand, midground subject, background: blurred dark theater audience. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Fix your data silos.",
+          "content": "Fix your data silos.\n\nScattered customer data destroys campaign performance and wastes precious marketing dollars.\n\nBuilding an in-house data hub brings clarity back.\n\nHere is a simple framework to unify your customer insights:\n\n1. Audit all touchpoints where users leave personal details.\n2. Centralize records into one privacy-safe repository.\n3. Clean duplicate entries weekly to keep segments accurate.\n\nHow do you keep your marketing data clean?\n\n📌 Source: Marketing Dive (\"How Nestlé built a consumer data hub by itself to fix fragmentation\")\n\n#DataHub #MarketingOps #ConsumerData #GrowthPlaybook",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "How Nestlé built a consumer data hub by itself to fix fragmentation",
+          "imageHeadline": "BUILD *DATA* HUBS",
+          "imageSubtext": "How to fix fragmented customer data in house.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://www.marketingdive.com/news/how-nestle-built-a-consumer-data-hub-by-self-to-fix-fragmentation/876888/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Startup Founder",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Startup Founder. Coffee shop workspace with warm pendant lights and rustic wooden interior. Close-up portrait. Smart casual blazer. Natural golden hour window light. Foreground: out-of-focus ceramic coffee cup, midground subject, background: blurred cozy café. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Make ads feel native.",
+          "content": "Make ads feel native.\n\nConsumers spend hours in private chat apps and gaming spaces, ignoring traditional feeds.\n\nBrands must show up where conversations actually happen.\n\nHere is how to win with messaging and gaming placements:\n\n1. Treat chat apps like direct conversational sales channels.\n2. Sponsor active gaming communities rather than static banners.\n3. Keep messaging helpful, short, and respectful of privacy.\n\nWhere do your best customer conversations start?\n\n📌 Source: Digiday (\"What marketers need to know about messaging as a media channel\")\n\n#MessagingChannel #BrandStrategy #ConsumerBehavior #DigitalAds",
+          "sourceName": "Digiday",
+          "sourceArticle": "What marketers need to know about messaging as a media channel",
+          "imageHeadline": "WIN *CHAT* APPS",
+          "imageSubtext": "Why private messaging is the next big media channel.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. AI Consultant. Technology command center with glowing blue server racks and digital monitors. Looking at camera. Modern startup hoodie. Cool cyan ambient monitor glow. Foreground: out-of-focus mechanical keyboard edge, midground subject, background: blurred glowing screens. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Optimize for answer engines.",
+          "content": "Optimize for answer engines.\n\nTraditional search traffic is dropping as AI tools give direct answers to users.\n\nIf your brand is missing from AI summaries, you are invisible.\n\nHere is how to secure your spot in AI results:\n\n1. Publish clear expert quotes and original proprietary research.\n2. Structure articles with simple direct answers to common questions.\n3. Partner with trusted publishers who feed data into answer engines.\n\nIs your content ready for AI search engines?\n\n📌 Source: Adweek (\"The Atlantic Is Selling Advertisers AI Visibility, Even As It Blocks AI Crawlers\")\n\n#AISearch #AEO #FutureOfTech #ContentStrategy",
+          "sourceName": "Adweek",
+          "sourceArticle": "The Atlantic Is Selling Advertisers AI Visibility, Even As It Blocks AI Crawlers",
+          "imageHeadline": "MASTER *AI* SEARCH",
+          "imageSubtext": "How to make your brand visible inside AI overviews.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://www.adweek.com/media/atlantic-advertisers-ai-visibility-pro-rata/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Business Strategist",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Strategy Consultant. Innovation lab with whiteboards and collaborative work pods. Presentation shot. White shirt with rolled sleeves. Clean overhead architectural lighting. Foreground: out-of-focus marker pen on desk, midground subject, background: blurred idea board. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Write better agent briefs.",
+          "content": "Write better agent briefs.\n\nAI shopping assistants fail when product descriptions lack specific details.\n\nGeneric tags confuse bots and lose you sales.\n\nHere is how to write prompts that AI agents understand:\n\n1. Add rich contextual details instead of basic keywords.\n2. Specify exact use cases, weather conditions, and formal levels.\n3. Test your product pages by asking AI bots to recommend them.\n\nHow do you brief your automated marketing tools?\n\n📌 Source: Digiday (\"Fashion’s AI shopping agents need a better brief from brands\")\n\n#AIAgents #PromptEngineering #ECommerce #MarketingWorkflow",
+          "sourceName": "Digiday",
+          "sourceArticle": "Fashion’s AI shopping agents need a better brief from brands",
+          "imageHeadline": "WRITE *SMART* BRIEFS",
+          "imageSubtext": "How to give AI shopping agents the data they need.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-22",
     "category": "marketing",
     "posts": [
