@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-24",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Documentary Interview",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Media studio",
+        "cameraStyle": "Interview setup",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance as a Strategy Consultant, sitting in a Media studio during an Interview setup, wearing a Smart casual blazer, soft studio lighting with a foreground glass pane, midground subject, and blurred studio background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Stop wasting ad spend on vanity metrics.",
+          "content": "Stop wasting ad spend on vanity metrics.\n\nWhen leadership asks where money goes, clicks and leads are not enough. You need to connect campaign costs directly to real business value.\n\n1. Map every dollar to a clear business milestone.\n2. Tie campaign objectives directly to revenue generated.\n3. Audit active spend weekly to cut dead weight.\n\nHow do you measure campaign ROI today?\n\n📌 Source: HubSpot Marketing (\"How campaign management improves marketing ROI\")\n\n#MarketingStrategy #BusinessGrowth #CampaignManagement #MarketingROI",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How campaign management improves marketing ROI",
+          "imageHeadline": "TRACK *REAL* ROI",
+          "imageSubtext": "Connect campaign costs directly to business value.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Book Author",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Premium Burgundy",
+        "characterRole": "Business Coach",
+        "environment": "Library",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance as a Business Coach, sitting at a desk in a Library, wearing a White shirt with rolled sleeves, warm reading light with a foreground stack of books, midground subject, and soft bookshelf background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Messy workflows kill great campaigns.",
+          "content": "Messy workflows kill great campaigns.\n\nWithout repeatable processes, requests live in random chats, creative files get lost, and sales teams miss critical context.\n\n1. Centralize all campaign requests in one shared board.\n2. Standardize creative asset folders for quick access.\n3. Pass rich customer context directly to sales reps.\n\nWhat is your biggest workflow bottleneck right now?\n\n📌 Source: HubSpot Marketing (\"Streamline marketing operations workflows in HubSpot\")\n\n#MarketingOps #WorkflowAutomation #Productivity #MarketingFramework",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Streamline marketing operations workflows in HubSpot",
+          "imageHeadline": "FIX YOUR *WORKFLOWS*",
+          "imageSubtext": "Turn messy marketing requests into repeatable systems.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "News Anchor",
+        "layoutFamily": "news-card",
+        "colorPalette": "Corporate Navy",
+        "characterRole": "News Anchor",
+        "environment": "City skyline office",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Charcoal executive suit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance as a News Anchor, in a City skyline office looking at camera, wearing a Charcoal executive suit, crisp broadcasting lights with a foreground news desk, midground subject, and blurred evening city view. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Publishers are changing the rules.",
+          "content": "Publishers are changing the rules.\n\nGoogle Zero changed how audiences find content overnight. Brands must adapt their distribution strategies to survive shifting referral traffic.\n\n1. Diversify traffic sources beyond traditional search engines.\n2. Build direct relationships through owned newsletters.\n3. Focus on high-intent community platforms.\n\nHow has your traffic strategy changed this year?\n\n📌 Source: Digiday (\"Digiday’s guide to what’s in and out for publishers in 2027\")\n\n#MediaTrends #Publishing #BrandStrategy #DigitalMarketing",
+          "sourceName": "Digiday",
+          "sourceArticle": "Digiday’s guide to what’s in and out for publishers in 2027",
+          "imageHeadline": "SURVIVE *GOOGLE ZERO*",
+          "imageSubtext": "Adapting brand distribution as search traffic shifts.",
+          "badgeText": "MEDIA TRENDS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "Conference Speaker",
+        "layoutFamily": "asymmetrical-grid",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance as a Keynote Speaker, speaking on an Auditorium stage, wearing a Conference speaker outfit, bright stage spotlights with a foreground microphone stand, midground subject, and dark auditorium audience. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI search is changing consumer habits.",
+          "content": "AI search is changing consumer habits.\n\nOver seventy percent of users now rely on AI answer engines and copilots to find products. If your brand is missing from these summaries, you are invisible.\n\n1. Optimize content for conversational answer engines.\n2. Build clear data structures that AI models can easily cite.\n3. Monitor how AI tools talk about your brand.\n\nAre you optimizing for AI search yet?\n\n📌 Source: HubSpot Marketing (\"The AI search landscape marketers need to understand\")\n\n#AISearch #FutureOfMarketing #SearchEngineOptimization #TechTrends",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "The AI search landscape marketers need to understand",
+          "imageHeadline": "MASTER *AI SEARCH*",
+          "imageSubtext": "How answer engines are reshaping modern brand discovery.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/ai-search-landscape"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "layered-depth",
+        "colorPalette": "Cyber Purple",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking away",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance as an AI Consultant, in a Technology command center looking away from camera, wearing a Modern startup hoodie, cool blue ambient server glow with a foreground holographic display, midground subject, and advanced tech workstations. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "AI agents are entering your CRM.",
+          "content": "AI agents are entering your CRM.\n\nSales and marketing alignment is getting a massive upgrade as intelligent agents start handling routine customer data tasks.\n\n1. Define repetitive customer touchpoints for automation.\n2. Train AI assistants on your core brand messaging.\n3. Review automated lead handoffs to ensure quality.\n\nHow do you use AI in your sales pipeline?\n\n📌 Source: HubSpot Marketing (\"AI agents for CRM: What they do and how to use them\")\n\n#AIAgents #CRM #MarketingAutomation #TechWorkflow",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "AI agents for CRM: What they do and how to use them",
+          "imageHeadline": "DEPLOY *AI AGENTS*",
+          "imageSubtext": "Automating CRM workflows for better sales alignment.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/ai-agents-for-crm"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-23",
     "category": "marketing",
     "posts": [
