@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-25",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-left",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Business Advisor",
+        "environment": "Creative workspace",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, acting as a Business Advisor in a Creative workspace, half-body portrait, wearing a Smart casual blazer, soft cinematic lighting with out-of-focus indoor plants in the foreground and a sleek minimalist wall in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Search data is hiding from you.",
+          "content": "Search data is hiding from you.\n\nGoogle stopped sharing exact keyword terms in analytics to protect user privacy. Your dashboard now just shows a blank space where rich search insights used to live.\n\nHere is how you recover visibility:\n1. Look at your search console queries directly instead of your website traffic tool.\n2. Group similar keyword phrases into big thematic buckets rather than tracking single words.\n3. Study your customer support chat logs to find the exact words real buyers use.\n\nHow do you track buyer intent today?\n\n📌 Source: HubSpot Marketing (\"How to recover “not provided” keywords in Google Analytics\")]\n\n#SearchMarketing #Analytics #DigitalStrategy #MarketingTips",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to recover “not provided” keywords in Google Analytics",
+          "imageHeadline": "RECOVER *LOST* DATA",
+          "imageSubtext": "Find out what your customers are searching for.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, acting as a Keynote Speaker on an Auditorium stage, speaking on stage, wearing a Conference speaker outfit, bright dramatic stage lighting with out-of-focus microphone stand in the foreground and a dark packed auditorium in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Fix your campaign conversion drop.",
+          "content": "Fix your campaign conversion drop.\n\nWhen campaigns stall out, most teams panic and rewrite their ad copy. Usually, the real culprit is a broken path from click to checkout.\n\nHere is a simple three-step playbook to fix it:\n1. Map every single click from the ad to the exact landing page headline.\n2. Remove any extra form fields that slow down a buyer on mobile phones.\n3. Test a single clear call-to-action button that states the exact next step.\n\nWhat is your biggest conversion bottleneck right now?\n\n📌 Source: Social Media Today (\"Meta adds more data to help connect ads to conversions\")]\n\n#ConversionRate #MarketingPlaybook #GrowthHacking #DigitalAds",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "Meta adds more data to help connect ads to conversions",
+          "imageHeadline": "FIX YOUR *FUNNEL*",
+          "imageSubtext": "Turn casual clicks into loyal paying customers.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://www.socialmediatoday.com/news/meta-adds-more-data-to-help-connect-ads-to-conversions/886665/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Startup Founder",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, acting as a Startup Founder in a Coffee shop workspace, close-up portrait, wearing a Smart casual blazer, warm ambient morning light with out-of-focus coffee cup in the foreground and a cozy wooden interior in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Holidays can save a brand.",
+          "content": "Holidays can save a brand.\n\nWhen a popular bakery chain hit rough store closures and layoffs, their new marketing leader did not panic or slash budgets. She leaned into the holiday season for a major comeback.\n\nHere is what you can learn from this turnaround:\n1. Use seasonal excitement to reintroduce your brand to lapsed customers.\n2. Keep your core product simple so first-time holiday shoppers understand your value immediately.\n3. Partner with creators who genuinely love your store experience.\n\nHow do you plan seasonal marketing pushes?\n\n📌 Source: Marketing Dive (\"Crumbl’s new CMO on using the holidays to jump-start a turnaround\")]\n\n#BrandStrategy #RetailMarketing #MarketingInsights #BusinessGrowth",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Crumbl’s new CMO on using the holidays to jump-start a turnaround",
+          "imageHeadline": "SEASONAL *COMEBACK*",
+          "imageSubtext": "How smart brands turn holiday excitement into growth.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/crumbls-new-cmo-on-using-the-holidays-to-jump-start-a-turnaround/886331/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, acting as an AI Consultant in a Technology command center, looking at camera, wearing a Modern startup hoodie, cool blue screen glow with out-of-focus server racks in the foreground and high-tech displays in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Agentic AI is entering marketing.",
+          "content": "Agentic AI is entering marketing.\n\nThink of agentic AI like a smart digital assistant that does not just write text, but actually takes actions across your business software to finish tasks for you.\n\nHere is how top brands are preparing for this shift:\n1. Audit your data systems so your AI helpers can read clean customer records.\n2. Build clear rules for your automated tools so they never send unapproved messages.\n3. Focus your human team on creative strategy while AI handles repetitive execution.\n\nAre you ready for autonomous marketing systems?\n\n📌 Source: Marketing Dive (\"How P&G’s new brand operating system scales marketing with agentic AI\")]\n\n#ArtificialIntelligence #MarketingInnovation #FutureOfWork #TechTrends",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "How P&G’s new brand operating system scales marketing with agentic AI",
+          "imageHeadline": "AGENTIC *AI ERA*",
+          "imageSubtext": "Let smart autonomous systems run your routine campaigns.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Slate Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, acting as a Strategy Consultant in an Innovation lab, presentation shot, wearing a White shirt with rolled sleeves, clean studio lighting with out-of-focus whiteboard in the foreground and modern workspace design in the background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Build an AI prompt for better briefs.",
+          "content": "Build an AI prompt for better briefs.\n\nA bad brief to your AI assistant always results in generic content that sounds like a robot wrote it.\n\nHere is a simple three-step workflow to fix your briefs:\n1. State the exact target audience in plain language like you are talking to a friend.\n2. Give the AI three examples of great writing styles you want it to copy.\n3. Ask the tool to point out flaws in your product pitch before it writes anything.\n\nHow do you structure your AI prompts?\n\n📌 Source: Social Media Today (\"Meta introduces white paper series exploring AI for marketers\")]\n\n#PromptEngineering #MarketingWorkflow #AIProductivity #ContentCreation",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "Meta introduces white paper series exploring AI for marketers",
+          "imageHeadline": "SMART *AI BRIEFS*",
+          "imageSubtext": "Stop getting boring content from your AI assistants.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-24",
     "category": "marketing",
     "posts": [
