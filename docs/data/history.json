@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-26",
+    "category": "ai",
+    "posts": [
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Business Advisor",
+        "environment": "Creative workspace",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Wearing a smart casual blazer in a creative workspace. Foreground has blurred indoor plants, midground features the manager smiling at the camera, background shows a modern creative office out of focus. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Stop writing content AI can easily copy.",
+          "content": "Stop writing content AI can easily copy.\n\nEvery day, feeds fill up with generic articles.\n\nReaders skim right past them because they lack a human soul.\n\nHere is how to fix your strategy:\n\n1. Share real stories from your actual day-to-day work.\n2. Interview your customers about their unexpected struggles.\n3. Take a strong, unfiltered stand on industry norms.\n\nHow do you keep your content feeling human?\n\n📌 Source: The Verge (\"Meta employees knew AI answers might 'drive traffic away from publishers'\")\n\n#ContentStrategy #Marketing #DigitalMarketing #BusinessGrowth",
+          "sourceName": "The Verge",
+          "sourceArticle": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+          "imageHeadline": "STOP *BORING* CONTENT",
+          "imageSubtext": "Why unique human insights beat generic AI drafts every time.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Strategy Consultant",
+        "environment": "Conference venue",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Wearing a white shirt with rolled sleeves in a conference venue. Foreground has a sleek podium edge, midground features the manager presenting on stage, background shows soft stage lights and an auditorium audience blurred. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Use code instead of math for data tasks.",
+          "content": "Use code instead of math for data tasks.\n\nAsking an AI tool to crunch complex spreadsheet numbers often leads to messy errors.\n\nLarge language models are built to predict words, not run exact calculations.\n\nTry this simple playbook instead:\n\n1. Ask the tool to write a short script to sort your numbers.\n2. Run that script safely in your environment.\n3. Review clean results without manual errors.\n\nHow do you handle data in your campaigns?\n\n📌 Source: Marketing AI Institute (\"Tell AI to Write Code Instead of Doing Math. It’s More Reliable\")\n\n#DataAnalytics #MarketingOps #Productivity #AItools",
+          "sourceName": "Marketing AI Institute",
+          "sourceArticle": "Tell AI to Write Code Instead of Doing Math. It’s More Reliable",
+          "imageHeadline": "CODE OVER *MATH*",
+          "imageSubtext": "Stop guessing spreadsheet numbers and let scripts do the work.",
+          "badgeText": "FRAMEWORK PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://www.marketingaiinstitute.com/blog/use-code-not-math-with-ai-maicon-2026"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Podcast Host",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "Turtleneck with blazer",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Wearing a turtleneck with blazer in a podcast studio. Foreground has a professional studio microphone out of focus, midground features the manager seated at a desk talking, background shows soundproofing panels and warm lights. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Nostalgia marketing works when kept fresh.",
+          "content": "Nostalgia marketing works when kept fresh.\n\nBrands often lean too hard on old memories without adding new value.\n\nAudiences crave familiar feelings combined with modern twists.\n\nHere is how top brands do it right:\n\n1. Bring back an iconic character in an unexpected setting.\n2. Keep the core emotional hook while updating the visual style.\n3. Make sure the message speaks to today's buyer.\n\nWhat is your favorite nostalgic brand campaign?\n\n📌 Source: Wired (\"The Year the Internet Learned to Stop Worrying and Love Fake Content\")\n\n#BrandStrategy #ConsumerPsychology #Marketing #Creativity",
+          "sourceName": "Wired",
+          "sourceArticle": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+          "imageHeadline": "NOSTALGIA *WINS*",
+          "imageSubtext": "How modern brands blend old memories with fresh creative angles.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Wearing a modern startup hoodie in a technology command center. Foreground has blurred glowing server racks, midground features the manager looking directly at the camera, background shows futuristic monitors with data streams. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Agentic AI is entering everyday workflows.",
+          "content": "Agentic AI is entering everyday workflows.\n\nBasic chatbots answer questions, but new systems actually complete multi-step tasks.\n\nThis shift changes how marketing teams operate daily:\n\n1. Delegate routine research and project organization to smart agents.\n2. Keep humans focused on high-level strategy and empathy.\n3. Test tools inside safe environments before full rollout.\n\nHow are you testing AI agents in your team?\n\n📌 Source: The Verge (\"Rabbit R1 gets a 'rebirth' with OS3 software overhaul\")\n\n#ArtificialIntelligence #FutureOfWork #TechTrends #MarketingAutomation",
+          "sourceName": "The Verge",
+          "sourceArticle": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+          "imageHeadline": "AGENTIC *WORKFLOWS*",
+          "imageSubtext": "Moving from simple chat tools to autonomous task execution.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Innovation Lab Researcher",
+        "layoutFamily": "layered-depth",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Researcher",
+        "environment": "Innovation lab",
+        "cameraStyle": "Over-the-shoulder",
+        "clothingStyle": "Charcoal executive suit",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Wearing a charcoal executive suit in an innovation lab. Foreground has a glass screen with data overlays, midground features the manager viewed from over the shoulder inspecting lab tests, background shows high-tech equipment softly blurred. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Fix your prompts to avoid AI word bloat.",
+          "content": "Fix your prompts to avoid AI word bloat.\n\nWithout clear guidance, AI models write too many words too quickly.\n\nKeep your prompts sharp and direct with this simple routine:\n\n1. Set strict word limits before generating any copy.\n2. Ask the tool to strip out filler phrases and corporate jargon.\n3. Request bullet points for faster reading.\n\nWhat is your go-to trick for better AI prompts?\n\n📌 Source: Ars Technica (\"Avoid Americanisms: Drowning in AI complaints, UK judge suggests better prompts\")\n\n#PromptEngineering #Productivity #AI #Workflows",
+          "sourceName": "Ars Technica",
+          "sourceArticle": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "imageHeadline": "SMART *PROMPTS*",
+          "imageSubtext": "How to stop AI from writing endless filler text.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-25",
     "category": "marketing",
     "posts": [
