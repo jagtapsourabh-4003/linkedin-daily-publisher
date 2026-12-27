@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-27",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "News Anchor",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Electric Blue",
+        "characterRole": "News Anchor",
+        "environment": "Media studio",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Charcoal executive suit",
+        "avatarPrompt": "Indian male news anchor in his late 30s with warm tan skin, short black hair, wearing black thick-framed glasses, friendly confident expression, professional appearance, working in a modern Media studio, looking at camera, wearing a Charcoal executive suit, warm key lighting with soft fill, foreground out-of-focus studio microphone, midground subject, background blurred production monitors. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "LINKS KILL *YOUR REACH*",
+          "content": "LINKS KILL *YOUR REACH*\n\nAdding website links directly into your LinkedIn posts drops your impressions by 28 percent.\n\nPlatforms want users to stay inside their app.\n\nHere is how to beat the algorithm penalty:\n\n1. Post pure text first and drop the link in the comments.\n2. Build engaging carousels that answer the core problem.\n3. Put the destination URL in your profile header instead.\n\nHow do you share your important links on social?\n\n📌 Source: Social Media Today (\"Adding links to LinkedIn posts limits reach: report\")\n\n#SocialMedia #MarketingNews #ContentStrategy #GrowthHacks",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "Adding links to LinkedIn posts limits reach: report",
+          "imageHeadline": "LINKS KILL *REACH*",
+          "imageSubtext": "Putting URLs in your post cuts impressions by 28%",
+          "badgeText": "MARKETING NEWS",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Strategy Consultant",
+        "environment": "Conference venue",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male strategy consultant in his late 30s with warm tan skin, short black hair, wearing black thick-framed glasses, friendly confident expression, professional appearance, standing in a large Conference venue, presentation shot, wearing a White shirt with rolled sleeves, bright stage lighting, foreground out-of-focus podium edge, midground subject, background blurred audience seats. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "FIX YOUR *DATA SILOS*",
+          "content": "FIX YOUR *DATA SILOS*\n\nRetail media networks are booming, but fragmented measurement remains a massive headache for brands.\n\nStop guessing where your actual conversions happen.\n\nFollow this simple data alignment framework:\n\n1. Map every retail partner to a single central dashboard.\n2. Standardize your conversion metrics across platforms.\n3. Review offsite retargeting data weekly.\n\nHow do you track your multi-channel retail ads?\n\n📌 Source: Digiday (\"As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027\")\n\n#RetailMedia #DataAnalytics #MarketingStrategy #GrowthPlaybook",
+          "sourceName": "Digiday",
+          "sourceArticle": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
+          "imageHeadline": "FIX YOUR *SILOS*",
+          "imageSubtext": "Build a unified retail media tracking playbook today",
+          "badgeText": "GROWTH FRAMEWORK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "World of Marketing Strategy",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male business coach in his late 30s with warm tan skin, short black hair, wearing black thick-framed glasses, friendly confident expression, professional appearance, sitting in a cozy Coffee shop workspace, close-up portrait, wearing a Smart casual blazer, natural window light, foreground out-of-focus coffee cup, midground subject, background blurred wooden interior. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "STEAL THE *SPOTLIGHT*",
+          "content": "STEAL THE *SPOTLIGHT*\n\nBrands are winning big by letting unexpected creators hijack their campaigns and celebrations.\n\nWhen you borrow cultural moments, your audience pays immediate attention.\n\nHere is how to apply this to your brand:\n\n1. Find trending pop culture celebrations in your niche.\n2. Partner with creators who can put a funny spin on them.\n3. Keep your product placement natural and effortless.\n\nWhat is your favorite recent brand crossover?\n\n📌 Source: Adweek (\"Chase Lets Quinta Brunson Steal Jalen Brunson’s 3-Point Celebration\")\n\n#BrandStrategy #CultureMarketing #CreativeAd #Copywriting",
+          "sourceName": "Adweek",
+          "sourceArticle": "Chase Lets Quinta Brunson Steal Jalen Brunson’s 3-Point Celebration",
+          "imageHeadline": "STEAL *SPOTLIGHT*",
+          "imageSubtext": "Borrow cultural moments to capture massive audience attention",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male AI consultant in his late 30s with warm tan skin, short black hair, wearing black thick-framed glasses, friendly confident expression, professional appearance, standing in a futuristic Technology command center, looking at camera, wearing a Modern startup hoodie, cool neon lighting, foreground out-of-focus glass terminal, midground subject, background blurred server racks. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI AGENTS *WATCH YOU*",
+          "content": "AI AGENTS *WATCH YOU*\n\nAI chat assistants are now scanning every user interaction to build deep ad targeting profiles.\n\nYour future customers are leaving intent clues inside conversational search tools.\n\nHere is how to prepare your marketing plan:\n\n1. Optimize your brand messaging for conversational AI prompts.\n2. Focus on intent-driven copy over traditional keywords.\n3. Build helpful answers that AI agents want to recommend.\n\nAre you ready for AI-driven ad targeting?\n\n📌 Source: Social Media Today (\"Meta will scan Muse interactions for ad targeting data\")\n\n#AIMarketing #FutureOfAds #TechTrends #MarketingInnovation",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "Meta will scan Muse interactions for ad targeting data",
+          "imageHeadline": "AI AGENTS *WATCH*",
+          "imageSubtext": "Chat interactions are shaping the future of ad targeting",
+          "badgeText": "AI MARKETING",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.socialmediatoday.com/news/meta-will-scan-muse-interactions-for-ad-targeting-data/886651/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Startup Founder",
+        "layoutFamily": "hero-center",
+        "colorPalette": "Deep Indigo",
+        "characterRole": "Startup Founder",
+        "environment": "Startup hub",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male startup founder in his late 30s with warm tan skin, short black hair, wearing black thick-framed glasses, friendly confident expression, professional appearance, standing in a vibrant Startup hub, half-body portrait, wearing a Smart casual blazer, ambient warm lighting, foreground out-of-focus green plant, midground subject, background blurred collaborative workspace. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "WIN *CREATOR COMMERCE*",
+          "content": "WIN *CREATOR COMMERCE*\n\nAs search engines shift toward AI overviews, referral traffic from traditional blogs is dropping fast.\n\nHuman connection and livestreams are replacing standard product discovery.\n\nHere is your workflow to win this shift:\n\n1. Partner with micro-creators to showcase your product in action.\n2. Turn customer questions into live video answers.\n3. Repurpose short video clips into high-converting social posts.\n\nHow is your traffic holding up against AI search?\n\n📌 Source: Digiday (\"TikTok Shop looks back on 2026 and sees creators everywhere\")\n\n#CreatorEconomy #AIWorkflow #MarketingTips #Ecommerce",
+          "sourceName": "Digiday",
+          "sourceArticle": "TikTok Shop looks back on 2026 and sees creators everywhere",
+          "imageHeadline": "WIN *COMMERCE*",
+          "imageSubtext": "Creators and livestreams are driving new product discovery",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-26",
     "category": "ai",
     "posts": [
