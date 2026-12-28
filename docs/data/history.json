@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-28",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "News Anchor",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Electric Blue",
+        "characterRole": "News Anchor",
+        "environment": "Media studio",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Charcoal executive suit",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, working as a News Anchor in a Media studio, looking at camera, wearing a Charcoal executive suit, with a foreground out-of-focus microphone, midground subject, and background studio monitor walls, shallow depth of field, cinematic lighting, shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Search traffic is shrinking fast.",
+          "content": "Search traffic is shrinking fast.\n\nGoogle recently admitted that AI summaries at the top of results pages are eating into referral traffic for publishers. When answers appear instantly on the results page, fewer people click through to websites.\n\nHere is how to adapt your strategy:\n1. Focus on unique data that AI cannot copy easily.\n2. Build direct relationships through newsletters and communities.\n3. Create content that answers complex follow-up questions.\n\nHow is your website handling the shift in search traffic?\n\n📌 Source: Social Media Today (\"Google says AI overviews are eating into referral traffic\")\n\n#SearchMarketing #SEO #DigitalStrategy #MarketingNews",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "Google says AI overviews are eating into referral traffic",
+          "imageHeadline": "TRAFFIC IS *SHRINKING*",
+          "imageSubtext": "AI summaries are taking clicks away from your website.",
+          "badgeText": "MARKETING UPDATE",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.socialmediatoday.com/news/google-says-ai-overviews-are-eating-into-referral-traffic/886670/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Strategy Consultant",
+        "environment": "Conference venue",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, working as a Strategy Consultant in a Conference venue, presentation shot, wearing a White shirt with rolled sleeves, with a foreground glass screen, midground subject, and background conference seating, shallow depth of field, cinematic lighting, shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Fix your creator campaign formats.",
+          "content": "Fix your creator campaign formats.\n\nNot all content formats drive the same results. Brand partnerships succeed when you match the format to the specific buyer journey stage rather than using a one-size-fits-all approach.\n\nTry this simple framework:\n1. Use short videos for quick brand awareness.\n2. Use deep-dive tutorials for product consideration.\n3. Use direct creator recommendations for conversions.\n\nWhich content format drives the best results for your brand?\n\n📌 Source: Digiday (\"Digiday+ Research: How content formats shape creator campaign performance\")\n\n#CreatorEconomy #InfluencerMarketing #MarketingStrategy #ContentPlaybook",
+          "sourceName": "Digiday",
+          "sourceArticle": "Digiday+ Research: How content formats shape creator campaign performance",
+          "imageHeadline": "FIX YOUR *FORMATS*",
+          "imageSubtext": "Match creator content formats to the buyer journey.",
+          "badgeText": "PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, working as a Business Coach in a Coffee shop workspace, close-up portrait, wearing a Smart casual blazer, with a foreground coffee cup, midground subject, and background warm cafe interior, shallow depth of field, cinematic lighting, shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Authenticity wins on social media.",
+          "content": "Authenticity wins on social media.\n\nTop brands are moving away from overly polished corporate ads. In 2027, social marketing strategy is consolidating around coherence and genuine human connection.\n\nHere is how to keep your brand grounded:\n1. Share real behind-the-scenes mistakes.\n2. Give creators creative freedom to speak naturally.\n3. Keep your core message simple and consistent.\n\nHow is your team adapting to changing social trends?\n\n📌 Source: Marketing Dive (\"4 shifts social-savvy brands are making in their marketing\")\n\n#SocialMedia #BrandStrategy #Authenticity #MarketingTrends",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "4 shifts social-savvy brands are making in their marketing",
+          "imageHeadline": "AUTHENTICITY *WINS*",
+          "imageSubtext": "Move away from polished corporate ads to build trust.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/4-shifts-social-savvy-brands-are-making-in-their-marketing/877308/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, working as an AI Consultant in a Technology command center, looking at camera, wearing a Modern startup hoodie, with a foreground glowing holographic display, midground subject, and background server racks, shallow depth of field, cinematic lighting, shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "Agentic shopping is here.",
+          "content": "Agentic shopping is here.\n\nMore than half of global consumers now use AI assistants for shopping decisions. Buyers are letting autonomous software compare prices and purchase products for them.\n\nHere is what this means for your brand:\n1. Optimize your product data for AI readability.\n2. Ensure clear pricing and feature descriptions.\n3. Build trust so AI recommends your items first.\n\nIs your product data ready for AI shopping agents?\n\n📌 Source: Adweek (\"7 Moves That Shaped Agentic Shopping in 2026\")\n\n#AgenticAI #Ecommerce #FutureOfWork #ArtificialIntelligence",
+          "sourceName": "Adweek",
+          "sourceArticle": "7 Moves That Shaped Agentic Shopping in 2026",
+          "imageHeadline": "AGENTIC *SHOPPING*",
+          "imageSubtext": "More than half of consumers now use AI to shop.",
+          "badgeText": "AI UPDATE",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://www.adweek.com/commerce/7-moves-that-shaped-agentic-shopping-in-2026/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Startup Founder",
+        "layoutFamily": "hero-center",
+        "colorPalette": "Deep Indigo",
+        "characterRole": "Startup Founder",
+        "environment": "Startup hub",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male manager in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, working as a Startup Founder in a Startup hub, half-body portrait, wearing a Smart casual blazer, with a foreground glass table, midground subject, and background open collaborative office, shallow depth of field, cinematic lighting, shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Track your traffic changes clearly.",
+          "content": "Track your traffic changes clearly.\n\nGoogle Analytics has rolled out expanded search trend data to help website managers navigate recent traffic shifts without guesswork.\n\nTry this simple workflow to audit your metrics:\n1. Open your search analytics dashboard.\n2. Filter for brand versus non-brand search terms.\n3. Compare your referral trends month-over-month.\n\nHow do you measure your organic search performance today?\n\n📌 Source: Social Media Today (\"Google Analytics gets expanded search trend data\")\n\n#Analytics #DataDriven #MarketingOps #Workflow",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "Google Analytics gets expanded search trend data",
+          "imageHeadline": "TRACK YOUR *METRICS*",
+          "imageSubtext": "Use expanded search trend data to audit website traffic.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://www.socialmediatoday.com/news/google-analytics-gets-expanded-search-trend-data/886531/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-27",
     "category": "marketing",
     "posts": [
