@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-29",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-left",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Business Advisor",
+        "environment": "Creative workspace",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in a smart casual blazer. In a creative workspace with indoor plants and soft ambient studio lighting in the midground, with a blurred bookshelf in the background. Foreground features an out-of-focus wooden desk corner. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "SMALL STORES *WIN BIG*",
+          "content": "SMALL STORES *WIN BIG*\n\nIndependent media agencies are finding clever ways to stand out against giant holding companies.\n\nTechnology is now the great equalizer. Anyone can access the same data.\n\nThe real edge is agility and personal client care.\n\n1. Move faster than big legacy teams.\n2. Offer direct access to top experts.\n3. Build custom solutions without red tape.\n\nHow do you think smaller teams can beat big budgets?\n\n📌 Source: Digiday (\"With tech as an equalizer, how will independent agencies compete with holdcos in 2027?\")\n\n#AgencyLife #MarketingStrategy #BusinessGrowth #SmallBusiness",
+          "sourceName": "Digiday",
+          "sourceArticle": "With tech as an equalizer, how will independent agencies compete with holdcos in 2027?",
+          "imageHeadline": "BEAT *BIG TECH*",
+          "imageSubtext": "How independent agencies outpace giant competitors today.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in a conference speaker outfit. Speaking on stage in a grand auditorium with warm spotlight illumination in the midground, and blurred audience seating in the background. Foreground features the edge of a wooden podium with a small microphone. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "FIX YOUR *REACH*",
+          "content": "FIX YOUR *REACH*\n\nAdding direct links to your LinkedIn posts often limits your organic reach.\n\nAlgorithms prefer content that keeps users inside the feed.\n\nStop dropping links in the main text box.\n\n1. Share valuable insights in the text first.\n2. Put your link in the first comment.\n3. Let the conversation grow organically.\n\nWhere do you usually put your links?\n\n📌 Source: Report (\"Adding links to LinkedIn posts limits reach\")\n\n#ContentStrategy #SocialSelling #LinkedInTips #GrowthHacks",
+          "sourceName": "Report",
+          "sourceArticle": "Adding links to LinkedIn posts limits reach: report",
+          "imageHeadline": "FIX YOUR *REACH*",
+          "imageSubtext": "Stop killing your post views with direct links.",
+          "badgeText": "FRAMEWORK PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": ""
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in a smart casual blazer. Sitting in a cozy coffee shop workspace with warm sunlight in the midground and a blurred rustic cafe interior in the background. Foreground features a coffee cup resting on a wooden table. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "KEEP IT *HUMAN*",
+          "content": "KEEP IT *HUMAN*\n\nAI is great for drafting copy, but it can never replace your real brand voice.\n\nMake sure your team understands your core values before asking AI for help.\n\nKeep the messy middle human.\n\n1. Define your unique brand tone first.\n2. Use AI for drafts, not final decisions.\n3. Protect your original point of view.\n\nHow do you keep your brand voice authentic?\n\n📌 Source: Adweek (\"Keep the Messy Middle Human ft. Ollie's Allison Stadd\")\n\n#BrandVoice #ContentCreation #MarketingTips #Authenticity",
+          "sourceName": "Adweek",
+          "sourceArticle": "Keep the Messy Middle Human ft. Ollie's Allison Stadd",
+          "imageHeadline": "KEEP IT *HUMAN*",
+          "imageSubtext": "Why your brand voice needs a human touch.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.adweek.com/brand-marketing/keep-the-messy-middle-human-ft-ollies-allison-stadd/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in a modern startup hoodie. Standing in a technology command center with glowing blue server racks in the midground and a blurred digital display wall in the background. Foreground features a frosted glass partition. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "BUILD *SMART* AGENTS",
+          "content": "BUILD *SMART* AGENTS\n\nCreating AI assistants used to require complex coding and developer teams.\n\nNow you can build custom marketing agents without writing a single line of code.\n\nAutomate your content calendar and support tickets easily.\n\n1. Pick a repetitive daily task.\n2. Outline your exact steps clearly.\n3. Connect your workflow to an easy builder tool.\n\nWhat task would you automate first?\n\n📌 Source: HubSpot Marketing (\"How to build AI agents without coding\")\n\n#AIAgents #MarketingAutomation #FutureOfWork #Productivity",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to build AI agents without coding",
+          "imageHeadline": "BUILD *SMART* AGENTS",
+          "imageSubtext": "Automate your marketing workflows without writing any code.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Podcast Host",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Deep Indigo",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in his late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in a white shirt with rolled sleeves. Sitting at a wooden studio desk in a podcast studio with professional acoustic foam panels in the midground and warm studio lighting in the background. Foreground features a vintage broadcast microphone. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "STOP *MANUAL* EMAILS",
+          "content": "STOP *MANUAL* EMAILS\n\nFollowing up with leads manually often means missing the sale.\n\nWhen a form sits on your desk all weekend, the buyer loses interest by Monday.\n\nSet up automated workflows so you never miss a warm lead.\n\n1. Map out your standard customer journey.\n2. Build clear trigger rules for every form fill.\n3. Test your automated sequence today.\n\nHow do you handle your weekly follow-ups?\n\n📌 Source: HubSpot Marketing (\"7 email automation workflows to set up in HubSpot\")\n\n#EmailMarketing #Automation #MarketingOps #SalesTips",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "7 email automation workflows to set up in HubSpot",
+          "imageHeadline": "STOP *MANUAL* EMAILS",
+          "imageSubtext": "Set up smart automated sequences for every lead.",
+          "badgeText": "WORKFLOW GUIDE",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/email-automation-workflows"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-28",
     "category": "marketing",
     "posts": [
