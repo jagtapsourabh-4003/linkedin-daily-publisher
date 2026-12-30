@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-30",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-left",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Business Advisor",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Playing the role of a Business Advisor inside an Executive boardroom with a glass screen and soft indoor plants in the foreground, sharp midground subject, and blurred modern architectural meeting space in the background, cinematic shallow depth of field. Wearing a Navy business suit. Professional studio lighting with rim highlights. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Search visibility is shifting fast.",
+          "content": "Search visibility is shifting fast.\n\nOpenAI and Google are rolling out direct visibility tools, completely changing how zero-click performance is measured. Brands relying purely on old metrics are flying blind.\n\n1. Track your brand mentions inside AI answer engines.\n2. Optimize for conversational intent over exact keywords.\n3. Measure engagement quality rather than sheer traffic volume.\n\nHow is your brand adapting to AI-driven search?\n\n📌 Source: Digiday (\"OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future\")\n\n#DigitalMarketing #SearchEngineOptimization #MarketingStrategy #FutureOfWork",
+          "sourceName": "Digiday",
+          "sourceArticle": "OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future",
+          "imageHeadline": "SEARCH IS *CHANGING*",
+          "imageSubtext": "How AI visibility tools are disrupting modern search optimization.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Playing the role of a Keynote Speaker on an Auditorium stage with a glowing stage microphone in the foreground, crisp midground subject, and softly lit audience seating in the background, cinematic shallow depth of field. Wearing a Conference speaker outfit. Dramatic stage spotlights and warm ambient glow. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Stop treating all customers the same.",
+          "content": "Stop treating all customers the same.\n\nAudience segmentation turns messy lead lists into high-converting revenue streams. When you group people by real behaviors, your messaging hits home instantly.\n\n1. Group contacts by recent behaviors, not just job titles.\n2. Tailor your core offer to match specific segment needs.\n3. Align your landing pages and email follow-ups to the group.\n\nWhat is your top audience segmentation trick?\n\n📌 Source: HubSpot Marketing (\"How audience segmentation improves campaign results\")\n\n#AudienceSegmentation #ConversionRate #GrowthHacking #B2BMarketing",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How audience segmentation improves campaign results",
+          "imageHeadline": "SEGMENT TO *WIN*",
+          "imageSubtext": "Boost conversions by grouping contacts based on real behavior.",
+          "badgeText": "FRAMEWORK PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://blog.hubspot.com/marketing/audience-segmentation-campaign-performance"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Playing the role of a Business Coach in a Coffee shop workspace with a steaming coffee cup in the foreground, sharp midground subject, and warm bokeh café lighting in the background, cinematic shallow depth of field. Wearing a Smart casual blazer. Natural golden hour window light. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Customization drives real brand growth.",
+          "content": "Customization drives real brand growth.\n\nBrands like Sweetgreen are expanding awareness among younger audiences by pairing up with culture creators and celebrities for personalized menu items.\n\n1. Partner with creators who genuinely match your brand vibe.\n2. Let customers build personalized experiences that feel unique.\n3. Tie product drops to cultural moments for instant attention.\n\nWhich recent brand partnership caught your eye?\n\n📌 Source: Marketing Dive (\"Sweetgreen steps up customization with celeb-backed marketing\")\n\n#BrandStrategy #CreatorEconomy #MarketingTrends #ConsumerBehavior",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Sweetgreen steps up customization with celeb-backed marketing",
+          "imageHeadline": "CUSTOMIZE YOUR *BRAND*",
+          "imageSubtext": "How Sweetgreen uses celeb partnerships to win younger buyers.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Playing the role of an AI Consultant in a Technology command center with floating holographic display borders in the foreground, crisp midground subject, and glowing server racks in the background, cinematic shallow depth of field. Wearing a Modern startup hoodie. Cool neon cyan and white technological illumination. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI traffic analytics are misleading.",
+          "content": "AI traffic analytics are misleading.\n\nRecent research shows that while AI referral traffic looks tiny on paper, those rare visitors convert into high-intent leads at nearly three times the standard rate.\n\n1. Look beyond vanity traffic metrics in your analytics dashboard.\n2. Optimize landing pages for visitors arriving from AI summaries.\n3. Track conversion quality rather than raw click volume.\n\nAre you tracking AI-driven conversions yet?\n\n📌 Source: HubSpot Marketing (\"AI traffic attribution: How to measure what analytics miss\")\n\n#AIMarketing #MarketingAnalytics #DataDriven #ArtificialIntelligence",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "AI traffic attribution: How to measure what analytics miss",
+          "imageHeadline": "AI TRAFFIC *CONVERTS*",
+          "imageSubtext": "Why low AI traffic volume delivers unusually high lead quality.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/ai-traffic-attribution"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Podcast Host",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Deep Indigo",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Playing the role of a Podcast Host in a Podcast studio with a professional studio microphone in the foreground, sharp midground subject, and acoustic wall panels in the background, cinematic shallow depth of field. Wearing a White shirt with rolled sleeves. Warm studio accent lighting. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "AI is shifting from creation to operation.",
+          "content": "AI is shifting from creation to operation.\n\nIn the creator economy, generative tools are moving past simple content drafting into automating complex workflows, scheduling, and distribution.\n\n1. Automate repetitive tagging and categorization tasks.\n2. Use AI assistants to manage content distribution queues.\n3. Focus human effort entirely on high-level creative direction.\n\nHow do you use AI in your daily marketing workflow?\n\n📌 Source: Digiday (\"In 2027, the creator economy will redraw lines around AI\")\n\n#AIWorkflows #CreatorEconomy #ProductivityHacks #MarketingOperations",
+          "sourceName": "Digiday",
+          "sourceArticle": "In 2027, the creator economy will redraw lines around AI",
+          "imageHeadline": "AUTOMATE YOUR *WORKFLOW*",
+          "imageSubtext": "Moving from generative creation to operational automation with AI.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-29",
     "category": "marketing",
     "posts": [
