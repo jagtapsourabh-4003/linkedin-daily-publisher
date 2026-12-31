@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-31",
+    "category": "ai",
+    "posts": [
+      {
+        "id": 1,
+        "designArchetype": "Marketing Concept Explained",
+        "layoutFamily": "news-card",
+        "colorPalette": "Corporate Navy",
+        "characterRole": "Business Advisor",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Business Advisor in a Technology command center, Looking at camera, Navy business suit. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Concept Explained",
+          "hook": "Why we always check the crowded restaurant.",
+          "content": "Why we always check the crowded restaurant.\n\nWhen you are in an unfamiliar city looking for dinner, which restaurant do you pick?\nThe empty one with zero guests, or the bustling one with a line out the door?\n\nAlmost everyone picks the crowded one. That is Social Proof.\n\nWhen people are uncertain, they look to the actions of others to guide their choice.\n\n3 easy ways to showcase social proof:\n1. Screenshot real feedback: Share genuine DMs and client compliments.\n2. Highlight specific metrics: \"Helped 150+ founders launch their newsletter.\"\n3. Video case studies: 60 seconds of an authentic client talking about their before & after.\n\nProof sells better than promises.\n\nWhat is the best testimonial your business has ever received?\n\n📌 Source: Marketing Week (\"Social Proof by Robert Cialdini: Why customer reviews, numbers, and testimonials do the heavy lifting in sales.\")\n\n#Marketing #Leadership #Innovation",
+          "sourceName": "Marketing Week",
+          "sourceArticle": "Social Proof by Robert Cialdini: Why customer reviews, numbers, and testimonials do the heavy lifting in sales.",
+          "sourceUrl": "https://www.marketingweek.com/",
+          "imageHeadline": "*SOCIAL PROOF* POWER",
+          "imageSubtext": "Why real customer proof beats any sales pitch.",
+          "badgeText": "INFLUENCE PRINCIPLE",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        }
+      },
+      {
+        "id": 2,
+        "designArchetype": "Marketing Framework Playbook",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Business Coach",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "Charcoal executive suit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Business Coach in a Executive boardroom, Presentation shot, Charcoal executive suit. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "How to turn a $0 reader into a $5,000 client.",
+          "content": "How to turn a $0 reader into a $5,000 client.\n\nYou cannot expect a stranger on the internet to immediately buy your $5,000 premium consulting package.\n\nYou need a Value Ladder:\n\n1. Rung 1 (Free Value): LinkedIn posts, free guides, or checklists (Builds awareness).\n2. Rung 2 (Low-Ticket Entry): A $20 book or $50 mini-course (Converts readers into buyers).\n3. Rung 3 (Core Offer): A $500 implementation program (Solves their main problem).\n4. Rung 4 (Premium Tier): High-touch 1-on-1 coaching or done-for-you service ($5,000+).\n\nAs trust increases, the value and price increase together.\n\nWhat does your current Value Ladder look like?\n\n📌 Source: Marketing Week (\"The Value Ladder Framework: Structuring offers with increasing value and price at each stage.\")\n\n#Marketing #Leadership #Innovation",
+          "sourceName": "Marketing Week",
+          "sourceArticle": "The Value Ladder Framework: Structuring offers with increasing value and price at each stage.",
+          "sourceUrl": "https://www.marketingweek.com/",
+          "imageHeadline": "THE *VALUE LADDER*",
+          "imageSubtext": "Ascend customers from free value to premium tiers.",
+          "badgeText": "OFFER ARCHITECTURE",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        }
+      },
+      {
+        "id": 3,
+        "designArchetype": "World of Marketing Strategy",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Startup Founder",
+        "environment": "Luxury office",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Startup Founder in a Luxury office, Half-body portrait, Smart casual blazer. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+          "content": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall\n\nDevelopers are turning free data export into shareable cards.\n\n3 key takeaways for your brand:\n1. Pay attention to early shifts before they become mainstream.\n2. Adapt your core strategy to protect your reach and conversion rates.\n3. Test and iterate on real data instead of assumptions.\n\nHow is your team responding to this shift?\n\n📌 Source: Ars Technica (\"Vibe coders take on Strava's $80 \"Year in Sport\" paywall\")\n\n#Marketing #Strategy #Growth #Leadership",
+          "sourceName": "Ars Technica",
+          "sourceArticle": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+          "sourceUrl": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+          "imageHeadline": "VIBE *CODERS* TAKE",
+          "imageSubtext": "Developers are turning free data export into shareable cards.",
+          "badgeText": "MARKETING UPDATE",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        }
+      },
+      {
+        "id": 4,
+        "designArchetype": "AI Marketing Concept",
+        "layoutFamily": "podcast-layout",
+        "colorPalette": "Cyber Purple",
+        "characterRole": "Podcast Host",
+        "environment": "Podcast studio",
+        "cameraStyle": "Sitting at desk",
+        "clothingStyle": "Turtleneck with blazer",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Podcast Host in a Podcast studio, Sitting at desk, Turtleneck with blazer. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "How to get the AI pop-ups in your Google Docs to go away",
+          "content": "How to get the AI pop-ups in your Google Docs to go away\n\nHere's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.\n\n3 key takeaways for your brand:\n1. Pay attention to early shifts before they become mainstream.\n2. Adapt your core strategy to protect your reach and conversion rates.\n3. Test and iterate on real data instead of assumptions.\n\nHow is your team responding to this shift?\n\n📌 Source: TechCrunch (\"How to get the AI pop-ups in your Google Docs to go away\")\n\n#Marketing #Strategy #Growth #Leadership",
+          "sourceName": "TechCrunch",
+          "sourceArticle": "How to get the AI pop-ups in your Google Docs to go away",
+          "sourceUrl": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "imageHeadline": "HOW *GET* THE",
+          "imageSubtext": "Here's what you need to do to get those pesky \"write with Ge.",
+          "badgeText": "AI CONCEPT",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        }
+      },
+      {
+        "id": 5,
+        "designArchetype": "AI Marketing Workflow",
+        "layoutFamily": "hero-center",
+        "colorPalette": "Crimson Red",
+        "characterRole": "Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male, late 30s, warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance, Speaker in a Auditorium stage, Speaking on stage, Conference speaker outfit. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Meta has been selling a sunny story about AI, but in private, its chief ...",
+          "content": "Meta has been selling a sunny story about AI, but in private, its chief ...\n\nIf you think anything is private anymore, ask Alexandr Wang how his day is going.\n\n3 key takeaways for your brand:\n1. Pay attention to early shifts before they become mainstream.\n2. Adapt your core strategy to protect your reach and conversion rates.\n3. Test and iterate on real data instead of assumptions.\n\nHow is your team responding to this shift?\n\n📌 Source: TechCrunch (\"Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\")\n\n#Marketing #Strategy #Growth #Leadership",
+          "sourceName": "TechCrunch",
+          "sourceArticle": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "imageHeadline": "META *HAS* BEEN",
+          "imageSubtext": "If you think anything is private anymore, ask Alexandr Wang .",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        }
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-30",
     "category": "marketing",
     "posts": [
