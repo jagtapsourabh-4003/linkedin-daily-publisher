@@ -1,5 +1,159 @@
 [
   {
+    "date": "2027-01-01",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "Forbes Cover",
+        "layoutFamily": "split-right",
+        "colorPalette": "Electric Blue",
+        "characterRole": "Strategy Consultant",
+        "environment": "Executive boardroom",
+        "cameraStyle": "Half-body portrait",
+        "clothingStyle": "Navy business suit",
+        "avatarPrompt": "Indian male manager in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in a navy business suit. Standing inside an executive boardroom with blurred glass windows in the background. Foreground features a sleek conference phone out of focus. Half-body portrait, shot with an 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "RETAIL MEDIA SURGE",
+          "content": "RETAIL MEDIA SURGE\n\nRetail giants are turning store shelves into digital ad screens.\n\nTraditional ad spaces are losing punch.\nBrands are winning by meeting shoppers right at checkout.\n\n1. Combine trade budgets with media dollars.\n2. Target buyers where they already shop.\n3. Measure real sales instead of clicks.\n\nHow is your brand shifting ad budgets this year?\n\n📌 Source: Adweek (\"Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales\")\n\nhttps://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/\n\n#RetailMedia #MarketingStrategy #BrandGrowth #AdSpend",
+          "sourceName": "Adweek",
+          "sourceArticle": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
+          "imageHeadline": "RETAIL *MEDIA* SURGE",
+          "imageSubtext": "How retail giants are turning store shelves into ad screens.",
+          "badgeText": "MARKETING STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male manager in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in a conference speaker outfit. Standing on a brightly lit auditorium stage with a large LED screen in the background. Foreground features a sleek wireless microphone out of focus. Speaking on stage, shot with an 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "THE AD RETRIEVAL FIX",
+          "content": "THE AD RETRIEVAL FIX\n\nAd fatigue happens when platforms show boring content.\n\nSmart apps are fixing this by updating how ads are found and served.\nBetter matching means less hidden ads and more happy buyers.\n\n1. Refresh your targeting logic often.\n2. Cut ads that users hide quickly.\n3. Test new retrieval feeds to boost engagement.\n\nHow do you keep ad fatigue low?\n\n📌 Source: Social Media Today (\"Pinterest improves ad serving efficiency\")\n\nhttps://www.socialmediatoday.com/news/pinterest-improvements-ad-serving-efficiency/886520/\n\n#AdTech #PerformanceMarketing #GrowthHacks #DigitalAds",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "Pinterest improves ad serving efficiency",
+          "imageHeadline": "THE AD *RETRIEVAL* FIX",
+          "imageSubtext": "Smart apps are updating how ads are found and served.",
+          "badgeText": "FRAMEWORK PLAYBOOK",
+          "ctaText": "GET REPORT",
+          "sourceUrl": "https://www.socialmediatoday.com/news/pinterest-improves-ad-serving-efficiency/886520/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "magazine-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male manager in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in a smart casual blazer. Sitting at a coffee shop workspace with warm pendant lighting and green plants in the background. Foreground features a steaming coffee cup out of focus. Close-up portrait, shot with an 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "HUMOR WINS BACK TRUST",
+          "content": "HUMOR WINS BACK TRUST\n\nBrand turnarounds start with real human laughs.\n\nStiff corporate ads often fall flat with tired buyers.\nBrands are winning by using comedy and famous talent to stay relatable.\n\n1. Drop the stiff industry jargon.\n2. Hire relatable comic talent for campaigns.\n3. Laugh at common customer pain points.\n\nWhat brand made you laugh recently?\n\n📌 Source: Marketing Dive (\"Planet Fitness enlists SNL talent for New Years ads highlighting humor\")\n\nhttps://www.marketingdive.com/news/planet-fitness-enlists-snl-talent-for-new-years-ads-highlighting-humor/886677/\n\n#BrandStrategy #HumorMarketing #ConsumerPsychology #MarketingTrends",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Planet Fitness enlists ‘SNL’ talent for New Year’s ads highlighting humor",
+          "imageHeadline": "HUMOR WINS *BACK* TRUST",
+          "imageSubtext": "Brand turnarounds start with real human laughs.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.marketingdive.com/news/planet-fitness-enlists-snl-talent-for-new-years-ads-highlighting-humor/886677/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male manager in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in a modern startup hoodie. Standing inside a technology command center with glowing blue server lights in the background. Foreground features a frosted glass partition out of focus. Looking at camera, shot with an 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "CONNECT AI TO CRM",
+          "content": "CONNECT AI TO CRM\n\nCopying data into chat windows wastes hours every day.\n\nNew standards let AI talk directly to your customer database safely.\nMarketers can now fetch real sales data using simple prompts.\n\n1. Set up secure API access for your AI tool.\n2. Ask simple questions to pull customer lists.\n3. Automate routine updates without manual data entry.\n\nHow do you connect AI to your workflow?\n\n📌 Source: HubSpot Marketing (\"Model Context Protocol: How it connects AI to your CRM\")\n\nhttps://blog.hubspot.com/marketing/model-context-protocol\n\n#AIMarketing #CRMAutomation #TechTrends #Productivity",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "Model Context Protocol: How it connects AI to your CRM",
+          "imageHeadline": "CONNECT AI *TO CRM*",
+          "imageSubtext": "New standards let AI talk directly to your database.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://blog.hubspot.com/marketing/model-context-protocol"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "floating-cards",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Strategy Consultant",
+        "environment": "Innovation lab",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male manager in late 30s with warm tan skin, black hair, black thick-framed glasses, friendly confident expression, professional appearance. Dressed in a white shirt with rolled sleeves. Standing inside an innovation lab with whiteboards and collaborative work tools in the background. Foreground features a wooden desktop out of focus. Presentation shot, shot with an 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "TRACK CHATGPT TRAFFIC",
+          "content": "TRACK CHATGPT TRAFFIC\n\nAnswer engines send real buyers to your website now.\n\nStandard analytics miss these new chat visits completely.\nSmart teams use custom link tags to measure this hidden traffic.\n\n1. Add unique tracking tags to your core landing pages.\n2. Filter your web analytics for chat referral sources.\n3. Measure closed deals coming from chat answers.\n\nAre you tracking AI search traffic yet?\n\n📌 Source: HubSpot Marketing (\"How to measure ChatGPT referral traffic in HubSpot\")\n\nhttps://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic\n\n#AIWorkflow #Analytics #GrowthHacks #MarketingTips",
+          "sourceName": "HubSpot Marketing",
+          "sourceArticle": "How to measure ChatGPT referral traffic in HubSpot",
+          "imageHeadline": "TRACK CHATGPT *TRAFFIC*",
+          "imageSubtext": "Standard analytics miss these new chat visits completely.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2026-12-31",
     "category": "ai",
     "posts": [
