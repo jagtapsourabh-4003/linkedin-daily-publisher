@@ -1,5 +1,159 @@
 [
   {
+    "date": "2027-01-02",
+    "category": "marketing",
+    "posts": [
+      {
+        "designArchetype": "News Anchor",
+        "layoutFamily": "news-card",
+        "colorPalette": "Slate Blue",
+        "characterRole": "News Anchor",
+        "environment": "Media studio",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Charcoal executive suit",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, short black hair, thick black-framed glasses, friendly confident expression, professional appearance, news anchor in a professional media studio background, looking directly at camera, wearing a charcoal executive suit, cinematic studio lighting. Foreground out-of-focus microphone, midground subject, blurred studio background. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Strategy & News",
+          "hook": "Streaming TV is splitting apart fast.",
+          "content": "Streaming TV is splitting apart fast.\n\nA new report on TV trends shows major shifts in sports rights, consolidation, and streaming survival.\n\nTraditional ad spaces are moving quickly to keep up with shifting viewer habits.\n\nHere are 3 ways to adapt your media spend:\n\n1. Diversify across smaller niche platforms instead of relying on one giant network.\n2. Shift budget toward live sports and event programming where audiences actually stay.\n3. Test short-form video placements to capture shrinking attention spans.\n\nHow is your team adjusting ad budgets this quarter?\n\n📌 Source: Adweek (\"6 Trends That Changed TV in 2026: Consolidation, Sports Rights, Netflix Struggles, and More\")\n\nhttps://www.adweek.com/convergent-tv/trends-changed-tv-2026-consolidation-sports-netflix/\n\n#MediaStrategy #StreamingTV #MarketingTrends #AdSpend",
+          "sourceName": "Adweek",
+          "sourceArticle": "6 Trends That Changed TV in 2026: Consolidation, Sports Rights, Netflix Struggles, and More",
+          "imageHeadline": "TV *TRENDS* SHIFT",
+          "imageSubtext": "Streaming landscape changes demand smarter media allocation strategies.",
+          "badgeText": "MARKETING UPDATE",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.adweek.com/convergent-tv/trends-changed-tv-2026-consolidation-sports-netflix/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 1
+      },
+      {
+        "designArchetype": "Consultant Presentation",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Dark Forest",
+        "characterRole": "Strategy Consultant",
+        "environment": "Conference venue",
+        "cameraStyle": "Presentation shot",
+        "clothingStyle": "White shirt with rolled sleeves",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, short black hair, thick black-framed glasses, friendly confident expression, professional appearance, strategy consultant presenting at a conference venue with presentation screen behind, wearing a white shirt with rolled sleeves, confident gesture. Foreground glass podium edge, midground subject, blurred conference audience. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "Marketing Framework Playbook",
+          "hook": "Turn retail foot traffic into digital sales.",
+          "content": "Turn retail foot traffic into digital sales.\n\nBig retailers are launching advanced ad options that mimic popular in-store demos with digital precision.\n\nConnecting offline interest to online retargeting is the fastest way to scale ROI.\n\nHere is a simple 3-step playbook:\n\n1. Map your in-store customer touchpoints where buyers show high intent.\n2. Set up offsite retargeting ads on social channels for those same visitors.\n3. Measure conversion lift across both physical and digital channels.\n\nWhat is your go-to strategy for cross-channel attribution?\n\n📌 Source: Marketing Dive (\"Sam’s Club rolls out new ad options as e-commerce surges\")\n\nhttps://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/\n\n#RetailMedia #GrowthPlaybook #EcommerceStrategy #MarketingROI",
+          "sourceName": "Marketing Dive",
+          "sourceArticle": "Sam’s Club rolls out new ad options as e-commerce surges",
+          "imageHeadline": "RETAIL *ADS* GROW",
+          "imageSubtext": "Bridge offline shopping behaviors with high-converting digital retargeting.",
+          "badgeText": "GROWTH PLAYBOOK",
+          "ctaText": "GET FRAMEWORK",
+          "sourceUrl": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 2
+      },
+      {
+        "designArchetype": "Magazine Editorial",
+        "layoutFamily": "editorial-cover",
+        "colorPalette": "Sunset Orange",
+        "characterRole": "Business Coach",
+        "environment": "Coffee shop workspace",
+        "cameraStyle": "Close-up portrait",
+        "clothingStyle": "Smart casual blazer",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, short black hair, thick black-framed glasses, friendly confident expression, professional appearance, business coach in a cozy coffee shop workspace, smiling warmly, wearing a smart casual blazer. Foreground warm coffee mug bokeh, midground subject, blurred cafe interior. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "World of Marketing Strategy",
+          "hook": "Traditional ads are losing their punch.",
+          "content": "Traditional ads are losing their punch.\n\nBrands spent the last year pouring budgets into branded podcasts, micro-series, and films.\n\nPeople do not want to be sold to. They want to be entertained.\n\nHere are 3 ways to build entertainment into your brand:\n\n1. Partner with creators who already know how to hold an audience's attention.\n2. Create serialized audio or video content instead of one-off banner ads.\n3. Focus on storytelling that solves a real customer problem with humor.\n\nHow does your brand keep audiences engaged past five seconds?\n\n📌 Source: Digiday (\"Why 2026 was the year of branded entertainment\")\n\nhttps://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss\n\n#ContentStrategy #BrandStorytelling #CreatorEconomy #MarketingInsights",
+          "sourceName": "Digiday",
+          "sourceArticle": "Why 2026 was the year of branded entertainment",
+          "imageHeadline": "BRANDED *CONTENT* WINS",
+          "imageSubtext": "Why entertainment is replacing standard banner ads for consumer attention.",
+          "badgeText": "BRAND STRATEGY",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 3
+      },
+      {
+        "designArchetype": "AI Futurist",
+        "layoutFamily": "modern-minimal",
+        "colorPalette": "Neon Cyan",
+        "characterRole": "AI Consultant",
+        "environment": "Technology command center",
+        "cameraStyle": "Looking at camera",
+        "clothingStyle": "Modern startup hoodie",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, short black hair, thick black-framed glasses, friendly confident expression, professional appearance, AI consultant in a glowing technology command center, looking at camera, wearing a modern startup hoodie. Foreground holographic data streams, midground subject, blurred server racks. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Concept",
+          "hook": "AI agents are running indie agency operations.",
+          "content": "AI agents are running indie agency operations.\n\nSmaller marketing teams are handing over routine client management tasks to automated software to scale up rosters fast.\n\nThis is not about replacing humans. It is about removing operational bottlenecks.\n\nHere are 3 ways to start using AI agents safely:\n\n1. Audit your daily client workflows to find repetitive manual handoffs.\n2. Deploy single-task AI agents for reporting and campaign checks first.\n3. Keep human oversight on all client-facing creative decisions.\n\nAre you trusting AI agents with client tasks yet?\n\n📌 Source: Digiday (\"Why indie agencies are handing over their operation to AI agents\")\n\nhttps://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss\n\n#AIAgents #MarketingAutomation #FutureOfWork #AgencyLife",
+          "sourceName": "Digiday",
+          "sourceArticle": "Why indie agencies are handing over their operation to AI agents",
+          "imageHeadline": "AI *AGENTS* SCALE",
+          "imageSubtext": "How smaller marketing teams are automating operations to handle more clients.",
+          "badgeText": "AI MARKETING",
+          "ctaText": "TRY WEB APP",
+          "sourceUrl": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 4
+      },
+      {
+        "designArchetype": "TED Speaker",
+        "layoutFamily": "presentation-slide",
+        "colorPalette": "Emerald Green",
+        "characterRole": "Keynote Speaker",
+        "environment": "Auditorium stage",
+        "cameraStyle": "Speaking on stage",
+        "clothingStyle": "Conference speaker outfit",
+        "avatarPrompt": "Indian male in late 30s with warm tan skin, short black hair, thick black-framed glasses, friendly confident expression, professional appearance, keynote speaker on a dimly lit auditorium stage, speaking to an audience, wearing a conference speaker outfit. Foreground stage spotlight flare, midground subject, blurred auditorium seats. Shot on 85mm lens, f/1.8 aperture, realistic lighting, shallow depth of field, premium professional photography, realistic skin texture, highly detailed, cinematic.",
+        "postContent": {
+          "style": "AI Marketing Workflow",
+          "hook": "Snapchat is patenting AI ads with your likeness.",
+          "content": "Snapchat is patenting AI ads with your likeness.\n\nNew patent filings show plans to display user images directly in personalized promotional content.\n\nPersonalization is moving from simple text tags to hyper-custom visual avatars.\n\nHere are 3 workflow tips for personalized creative:\n\n1. Prepare high-resolution brand asset libraries for instant AI rendering.\n2. Set clear privacy guidelines for user likeness permissions in campaigns.\n3. Test small custom visual variations before scaling ad spend.\n\nWould you interact with an ad featuring your own digital likeness?\n\n📌 Source: Social Media Today (\"Snap Inc. patents AI ads featuring users’ likenesses\")\n\nhttps://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/\n\n#AIAds #Personalization #Snapchat #MarketingInnovation",
+          "sourceName": "Social Media Today",
+          "sourceArticle": "Snap Inc. patents AI ads featuring users’ likenesses",
+          "imageHeadline": "AI *LIKENESS* ADS",
+          "imageSubtext": "How patented AI features are changing personal advertising experiences.",
+          "badgeText": "AI WORKFLOW",
+          "ctaText": "READ FULL POST",
+          "sourceUrl": "https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/"
+        },
+        "layoutConfig": {
+          "dimensions": {
+            "width": 1080,
+            "height": 1080
+          }
+        },
+        "id": 5
+      }
+    ],
+    "selectedPostId": null,
+    "postedAt": null,
+    "status": "draft"
+  },
+  {
     "date": "2027-01-01",
     "category": "marketing",
     "posts": [
